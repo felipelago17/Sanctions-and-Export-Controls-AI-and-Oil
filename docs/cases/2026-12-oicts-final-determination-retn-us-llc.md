@@ -18,11 +18,11 @@
 
 ## Process point raised by practitioners
 
-Cannon notes that the published determination says nothing about RETN's ties to a foreign adversary or the risks of the transactions, and argues RETN should have had an Initial Determination and a chance to respond, and a more detailed Final Determination. That is her view, not a finding. The rule text requires a Final Determination to describe the Secretary's determination and be unclassified (<cite index="9-1">15 CFR 791.109</cite>); whether the process steps were followed here is **not shown** in the sources read.
+Cannon notes that the published determination says nothing about RETN's ties to a foreign adversary or the risks of the transactions, and argues RETN should have had an Initial Determination and a chance to respond, and a more detailed Final Determination. That is her view, not a finding. The rule text requires a Final Determination to describe the Secretary's determination and be unclassified (15 CFR 791.109); whether the process steps were followed here is **not shown** in the sources read.
 
 ## Context
 
-The only earlier ICTS Final Determination I verified is the June 2024 Kaspersky action, <cite index="4-1">which prohibited Kaspersky Lab, Inc. and its affiliates from providing anti-virus software and cybersecurity products or services in the United States or to U.S. persons</cite>. That determination, by contrast, set out <cite index="8-1">a reasoned basis tied to Russian jurisdiction</cite>. OICTS's program is <cite index="5-1">framed around foreign adversary risks to ICTS transactions</cite>.
+The only earlier ICTS Final Determination I verified is the June 2024 Kaspersky action, which prohibited Kaspersky Lab, Inc. and its affiliates from providing anti-virus software and cybersecurity products or services in the United States or to U.S. persons. That determination, by contrast, set out a reasoned basis tied to Russian jurisdiction. OICTS's program is framed around foreign adversary risks to ICTS transactions.
 
 ## Why it matters
 
