@@ -190,6 +190,18 @@ Gibson Dunn (Timura, Bhavsar, Chae, Holmberg, Axelrod), "BIS Expands Advanced Co
 
 ---
 
+## Practitioner commentary — DLA Piper client briefing (20 November 2026)
+
+*Source: DLA Piper, "Closing the cloud loophole: New US chip controls hit China and Southeast Asia", 4-page briefing dated 20 Nov 2026 (PDF supplied by the user and read in full; paraphrased). It reflects the rule as released for public inspection on 16 Nov, not the final published text. The footer marks it as an internal publication not for external distribution without the owner's permission, so treat it as for personal research only.*
+
+- **Framing:** a 132-page interim final rule, effective on Federal Register publication, with a 60-day comment period; two headline effects: a new destination licence requirement and a new end-use control on large-scale compute.
+- **Destination control:** licence for exports, reexports and in-country transfers of covered items to Indonesia, Malaysia, Singapore, Thailand and Brazil, with an exception for data centres owned or operated by US-headquartered companies (or whose ultimate parent is US-headquartered) and, where applicable, in specified allied countries. Applications need detailed party disclosure, in practice including anticipated remote users. DLA Piper expects US hyperscaler-anchored projects to proceed largely on existing timelines and local, Chinese-linked or other third-country operators to face delay.
+- **Consolidation:** existing licence requirements for D:1, D:4 and D:5 (other than A:5/A:6) are consolidated, and special arrangements for certain shipments to the UAE are preserved. Vietnam and others were already licensed.
+- **End-use control:** licence where there is "knowledge" that items go to a data centre anywhere that will provide access above 12,000,000 aggregate TPP, at one or across linked data centres, to or for companies headquartered in, or with an ultimate parent in, China, Macau or other D:5 destinations. It reaches existing deployments, and a change of end user (its example: Japanese to China-headquartered offtaker) may itself need a licence. 90 days from the effective date to apply for a licence for existing significant services. Narrow carve-out for exclusively recommender-type systems that excludes any generative system.
+- **Other:** rescinds the January 2025 AI Diffusion Rule; heightened due diligence for foundries and outsourced assembly and test providers.
+- **Practical points:** incumbents must choose between licensing, with extensive disclosure and risk of conditions curtailing customers, or not licensing and accepting enforcement, denial and possible Entity List risk. Expect negotiation over who files and who bears denial risk; revisit conditions precedent, covenants and termination rights in financing, supply and offtake documents. KYC should cover ultimate-parent headquarters, aggregate compute across linked facilities and end-use certifications. The briefing also flags possible effects on Chinese tech valuations and Hong Kong IPOs, and policy volatility tied to a pending trilateral summit.
+- **Recommended steps (five):** map shipments to the five countries and test the US-HQ exception; identify D:5-headquartered customers and measure aggregate access against the TPP threshold; decide quickly on the 90-day licence window; review project documents; strengthen KYC and end-use certification.
+
 ## Contested and Unverified Items
 
 - **Draft status:** The display copy is a pre-publication draft; final text, section numbers and dates may differ.
@@ -216,9 +228,11 @@ Gibson Dunn (Timura, Bhavsar, Chae, Holmberg, Axelrod), "BIS Expands Advanced Co
 - **Secondary commentary:** Press characterisations (e.g. of motivations or political context) are not relied on here.
 
 ---
+- **DLA Piper briefing (20 Nov):** consistent with the other alerts on the five-country licence, the US-HQ exception, the 12,000,000 TPP test, the 90-day window and the recommender carve-out; based on the public-inspection copy, not the published text.
 
 ## Sources
 
+- DLA Piper, "Closing the cloud loophole: New US chip controls hit China and Southeast Asia", client briefing, 20 Nov 2026 (PDF supplied; internal-publication footer)
 - BIS, "BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology", press release, 16 Nov 2026 (Office of Congressional and Public Affairs): <https://media.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology>
 - BIS, display copy of the interim final rule "Addressing Remote Access to Advanced Semiconductors", RIN 0694-AK50: <https://www.bis.gov/media/documents/rin-0694-ak50.pdf>
 - Secondary summaries cross-checked against the rule text: FourWeekMBA; shiftdelete.net; ai-tldr.dev; MLQ.ai (Nov 2026)
