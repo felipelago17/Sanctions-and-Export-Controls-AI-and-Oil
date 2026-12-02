@@ -373,5 +373,20 @@
       "EAR",
       "OFAC"
     ]
+  },
+  {
+    "event_id": "FR-2026-12-01-8047",
+    "date": "2026-12-01",
+    "event_name": "Notice of Final Determination: Case No. ICTS-2025-006, RETN US LLC",
+    "jurisdiction": "US",
+    "regulation": "Federal Register",
+    "status": "Final rule",
+    "enforcement_likelihood": "Medium",
+    "impact_assessment": "Pursuant to Executive Order (E.O.) 13873 (Securing the Information and Communications Technology and Services Supply Chain) and the Securing the Information and Communications Technology and Services ",
+    "tracking_url": "https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc",
+    "topics": [
+      "EAR",
+      "OFAC"
+    ]
   }
 ]
