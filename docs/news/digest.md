@@ -9,6 +9,41 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-02
+
+### Official & Regulatory
+
+- **[Baker McKenzie Sanctions]** [UK expands Yemen sanctions with asset freeze on the Houthis and senior officials](https://sanctionsnews.bakermckenzie.com/uk-expands-yemen-sanctions-with-asset-freeze-on-the-houthis-and-senior-officials/)
+- **[OFAC]** [Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks](https://home.treasury.gov/news/press-releases/sb0699/)
+- **[OFAC]** [Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain](https://home.treasury.gov/news/press-releases/sb0697/)
+- **[OFAC]** [Operation Economic Outcast Targets Iran's Proxy Networks](https://home.treasury.gov/news/press-releases/sb0692/)
+- **[OFAC]** [Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0689/)
+- **[OFAC]** [Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0696/)
+- **[OFAC]** [Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia](https://home.treasury.gov/news/press-releases/sb0695/)
+- **[OFAC]** [Operation Economic Outcast Sanctions Eight Canadian Money Services Businesses Enabling Iranian Regime](https://home.treasury.gov/news/press-releases/sb0686/)
+- **[OFAC]** [Treasury Targets Global Scam Networks and the Corporate Infrastructure That Enables Them](https://home.treasury.gov/news/press-releases/sb0683/)
+- **[OFAC]** [Operation Economic Outcast Targets Global Maritime Fraud Network Supporting Iranian Regime](https://home.treasury.gov/news/press-releases/sb0681/)
+- **[OFAC]** [Treasury Sanctions Rwandan Ministry of Defence and Financial Institution Supporting M23](https://home.treasury.gov/news/press-releases/sb0668/)
+- **[Federal Register]** [Deregistration Under Section 8(f) of the Investment Company Act of 1940 (2026-12-01)](https://www.federalregister.gov/documents/2026/12/01/2026-24368/deregistration-under-section-8f-of-the-investment-company-act-of-1940)
+- **[Federal Register]** [Proposed Information Collection Activity; Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants Community Needs and Readiness Assessment Guidance and Implementation Plan Guidance (2026-12-01)](https://www.federalregister.gov/documents/2026/12/01/2026-24352/proposed-information-collection-activity-tribal-maternal-infant-and-early-childhood-home-visiting)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Law Firm Analysis
+
+- **[Gibson Dunn]** [Gibson Dunn Shortlisted for Four Chambers France Awards 2027](https://www.gibsondunn.com/gibson-dunn-shortlisted-for-four-chambers-france-awards-2027/)
+- **[Gibson Dunn]** [Rahim Moloo Discusses Liberty Mutual Victory, Advice to Young Lawyers With Law360 After Being Named International Arbitration MVP](https://www.gibsondunn.com/rahim-moloo-discusses-liberty-mutual-victory-advice-to-young-lawyers-with-law360-after-being-named-international-arbitration-mvp/)
+- **[Gibson Dunn]** [Maurice Suh Discusses Jordan Chiles Case, Sports Law Practice After Being Named Law360 Sports and Betting MVP](https://www.gibsondunn.com/maurice-suh-discusses-jordan-chiles-case-sports-law-practice-after-being-named-law360-sports-and-betting-mvp/)
+- **[Gibson Dunn]** [Gibson Dunn Named Capital Markets Team of the Year at Law.com 2026 British Legal Awards](https://www.gibsondunn.com/gibson-dunn-named-capital-markets-team-of-the-year-at-law-com-2026-british-legal-awards/)
+
+### Think Tanks & Academic
+
+- **[Just Security]** [Law as “Friction”: The Strategic, Operational, and Tactical Consequences of International Law Compliance](https://www.justsecurity.org/166010/law-friction-strategic-consequences-international-law/?utm_source=rss&utm_medium=rss&utm_campaign=law-friction-strategic-consequences-international-law)
+- **[Just Security]** [Early Edition: December 1, 2026](https://www.justsecurity.org/166351/early-edition-december-1-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-1-2026)
+- **[Just Security]** [Collection: U.S. Lethal Strikes on Suspected Drug Traffickers, Operation Southern Spear, Operation Absolute Resolve](https://www.justsecurity.org/120753/collection-u-s-lethal-strikes-on-suspected-drug-traffickers/?utm_source=rss&utm_medium=rss&utm_campaign=collection-u-s-lethal-strikes-on-suspected-drug-traffickers)
+- **[Atlantic Council]** [Kushner interview raises questions over US role in Russia-Ukraine talks](https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks/)
+
+---
+
 ## 2026-12-02 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
