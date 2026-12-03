@@ -68,3 +68,5 @@ A Financial Times investigation reports that **Alice Huang**, a former **Megaspe
 - [BIS Affiliates Rule](../regulations/uae/bis-affiliates-rule.md)
 
 *Case note prepared 22 November 2026. Informational only; not legal advice.*
+
+**Update (3 Dec 2026):** Jensen Huang testified publicly before the Senate Banking Committee; see the [hearing case study](2026-12-senate-banking-huang-export-controls-hearing.md).
