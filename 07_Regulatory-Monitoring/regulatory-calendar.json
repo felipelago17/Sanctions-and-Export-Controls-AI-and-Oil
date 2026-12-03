@@ -388,5 +388,35 @@
       "EAR",
       "OFAC"
     ]
+  },
+  {
+    "event_id": "FR-2026-12-02-1416",
+    "date": "2026-12-02",
+    "event_name": "Presidential Determination on Eligibility of the Syrian Arab Republic To Receive Defense Articles and Defense Services Under the Foreign Assistance Act of 1961 and the Arms Export Control Act",
+    "jurisdiction": "US",
+    "regulation": "Federal Register",
+    "status": "Final rule",
+    "enforcement_likelihood": "Medium",
+    "impact_assessment": "",
+    "tracking_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles",
+    "topics": [
+      "EAR",
+      "OFAC"
+    ]
+  },
+  {
+    "event_id": "FR-2026-12-02-2422",
+    "date": "2026-12-02",
+    "event_name": "Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Comment Request; Cybersecurity and Infrastructure Security Agency Vulnerability Assessments",
+    "jurisdiction": "US",
+    "regulation": "Federal Register",
+    "status": "Final rule",
+    "enforcement_likelihood": "Medium",
+    "impact_assessment": "The Infrastructure Security Division (ISD), an office within Cybersecurity and Infrastructure Security Agency (CISA) submits the following information collection request) to the Office of Management a",
+    "tracking_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24442/information-collection-activities-submission-to-the-office-of-management-and-budget-for-review-and",
+    "topics": [
+      "EAR",
+      "OFAC"
+    ]
   }
 ]
