@@ -9,6 +9,43 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-04
+
+### Official & Regulatory
+
+- **[OFAC]** [Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank](https://home.treasury.gov/news/press-releases/sb0702/)
+- **[OFAC]** [Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks](https://home.treasury.gov/news/press-releases/sb0699/)
+- **[OFAC]** [Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain](https://home.treasury.gov/news/press-releases/sb0697/)
+- **[OFAC]** [Operation Economic Outcast Targets Iran's Proxy Networks](https://home.treasury.gov/news/press-releases/sb0692/)
+- **[OFAC]** [Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0689/)
+- **[OFAC]** [Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0696/)
+- **[OFAC]** [Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia](https://home.treasury.gov/news/press-releases/sb0695/)
+- **[OFAC]** [Operation Economic Outcast Sanctions Eight Canadian Money Services Businesses Enabling Iranian Regime](https://home.treasury.gov/news/press-releases/sb0686/)
+- **[OFAC]** [Treasury Targets Global Scam Networks and the Corporate Infrastructure That Enables Them](https://home.treasury.gov/news/press-releases/sb0683/)
+- **[OFAC]** [Operation Economic Outcast Targets Global Maritime Fraud Network Supporting Iranian Regime](https://home.treasury.gov/news/press-releases/sb0681/)
+- **[Federal Register]** [AP1000 Design Certification Renewal; Withdrawal (2026-12-04)](https://www.federalregister.gov/documents/2026/12/04/2026-24698/ap1000-design-certification-renewal-withdrawal)
+- **[Federal Register]** [Air Quality Plan; California; Mojave Desert Air Quality Management District; Graphic Arts and Paper, Film, Foil, and Fabric Coatings (2026-12-04)](https://www.federalregister.gov/documents/2026/12/04/2026-24691/air-quality-plan-california-mojave-desert-air-quality-management-district-graphic-arts-and-paper)
+- **[Federal Register]** [Air Plan Approval; Illinois; Redesignation of the Illinois Portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards (2026-12-04)](https://www.federalregister.gov/documents/2026/12/04/2026-24690/air-plan-approval-illinois-redesignation-of-the-illinois-portion-of-the-st-louis-mo-il-area-to)
+- **[Federal Register]** [Air Plan Approval; Missouri; Redesignation of the Missouri portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards (2026-12-04)](https://www.federalregister.gov/documents/2026/12/04/2026-24689/air-plan-approval-missouri-redesignation-of-the-missouri-portion-of-the-st-louis-mo-il-area-to)
+- **[Federal Register]** [Senior Executive Service Performance Review Board (2026-12-04)](https://www.federalregister.gov/documents/2026/12/04/2026-24674/senior-executive-service-performance-review-board)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Think Tanks & Academic
+
+- **[Just Security]** [Russia is Still Fighting its War Against Ukraine – But it May Already Have Failed](https://www.justsecurity.org/166829/russia-war-on-ukraine-already-failed/?utm_source=rss&utm_medium=rss&utm_campaign=russia-war-on-ukraine-already-failed)
+- **[Just Security]** [Early Edition: December 4, 2026](https://www.justsecurity.org/166927/early-edition-december-4-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-4-2026)
+- **[Just Security]** [Early Edition: December 3, 2026](https://www.justsecurity.org/166729/early-edition-december-3-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-3-2026)
+- **[Atlantic Council]** [De Kruijf interviewed on Politico’s Brussels Playbook Podcast on US sanctions against International Criminal Court](https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-interviewed-on-politicos-brussels-playbook-podcast-on-us-sanctions-against-international-criminal-court/)
+- **[Atlantic Council]** [Lichfield and De Kruijf quoted in El Economista on legal loopholes in the US-Russia diesel deal](https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-and-de-kruijf-quoted-in-el-economista-on-legal-loopholes-in-the-us-russia-diesel-deal/)
+- **[Atlantic Council]** [Nikoladze quoted in The Dispatch on the challenges of enforcing export controls on AI chips](https://www.atlanticcouncil.org/insight-impact/in-the-news/nikoladze-quoted-in-the-dispatch-on-the-challenges-of-enforcing-export-controls-on-ai-chips/)
+- **[Atlantic Council]** [De Kruijf cited in National Security Journal on bipartisan calls for stricter export controls following Huang’s reinstatement](https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-national-security-journal-on-bipartisan-calls-for-stricter-export-controls-following-huangs-reinstatement/)
+- **[Atlantic Council]** [Chalecki quoted in Al Jazeera on potential US tariffs on Mexico](https://www.atlanticcouncil.org/insight-impact/in-the-news/chalecki-quoted-in-al-jazeera-on-potential-us-tariffs-on-mexico/)
+- **[Atlantic Council]** [Putin turns to terror tactics as Russia’s invasion falters on the battlefield](https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/)
+- **[Atlantic Council]** [Five ways European defense has changed since Russia’s invasion of Ukraine](https://www.atlanticcouncil.org/dispatches/five-ways-european-defense-has-changed-since-russias-invasion-of-ukraine/)
+- **[Atlantic Council]** [Will a million more satellites end astronomy’s golden age?](https://www.atlanticcouncil.org/blogs/geotech-cues/will-a-million-more-satellites-end-astronomys-golden-age/)
+
+---
+
 ## 2026-12-04 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
