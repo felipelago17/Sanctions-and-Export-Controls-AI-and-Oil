@@ -9,6 +9,48 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-05
+
+### Official & Regulatory
+
+- **[OFAC]** [Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank](https://home.treasury.gov/news/press-releases/sb0702/)
+- **[OFAC]** [Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks](https://home.treasury.gov/news/press-releases/sb0699/)
+- **[OFAC]** [Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain](https://home.treasury.gov/news/press-releases/sb0697/)
+- **[OFAC]** [Operation Economic Outcast Targets Iran's Proxy Networks](https://home.treasury.gov/news/press-releases/sb0692/)
+- **[OFAC]** [Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0689/)
+- **[OFAC]** [Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0696/)
+- **[OFAC]** [Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia](https://home.treasury.gov/news/press-releases/sb0695/)
+- **[OFAC]** [Operation Economic Outcast Sanctions Eight Canadian Money Services Businesses Enabling Iranian Regime](https://home.treasury.gov/news/press-releases/sb0686/)
+- **[OFAC]** [Treasury Targets Global Scam Networks and the Corporate Infrastructure That Enables Them](https://home.treasury.gov/news/press-releases/sb0683/)
+- **[OFAC]** [Operation Economic Outcast Targets Global Maritime Fraud Network Supporting Iranian Regime](https://home.treasury.gov/news/press-releases/sb0681/)
+- **[Federal Register]** [Technical Amendment to List of User Fee Airports: Adding Waterbury-Oxford Airport and Removing Two Airports (2026-12-07)](https://www.federalregister.gov/documents/2026/12/07/2026-24804/technical-amendment-to-list-of-user-fee-airports-adding-waterbury-oxford-airport-and-removing-two)
+- **[Federal Register]** [Agency Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Request for Comment; Annual Motor Vehicle and Child Restraint Compliance Information Requests (2026-12-07)](https://www.federalregister.gov/documents/2026/12/07/2026-24787/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-for)
+- **[Federal Register]** [Endangered and Threatened Wildlife and Plants; Initiation of 5-Year Reviews of Seven Northeastern Species (2026-12-07)](https://www.federalregister.gov/documents/2026/12/07/2026-24785/endangered-and-threatened-wildlife-and-plants-initiation-of-5-year-reviews-of-seven-northeastern)
+- **[Federal Register]** [Restricted Area: Fort McNair (2026-12-07)](https://www.federalregister.gov/documents/2026/12/07/2026-24780/restricted-area-fort-mcnair)
+- **[Federal Register]** [Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review; Extension of Comment Period (2026-12-07)](https://www.federalregister.gov/documents/2026/12/07/2026-24778/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and)
+- **[Federal Register]** [Nordwind Airlines, Leningradskaya Str., Building 25, Office 27.28, Khimki City, 141402, Russia; Order Renewing Temporary Denial of Export Privileges (2026-12-07)](https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Law Firm Analysis
+
+- **[Gibson Dunn]** [Thomas Mastoras Discusses Reasons for Joining Gibson Dunn, Liability Management Trends With Octus](https://www.gibsondunn.com/thomas-mastoras-discusses-reasons-for-joining-gibson-dunn-liability-management-trends-with-octus/)
+- **[Gibson Dunn]** [Gibson Dunn Advised SpaceX on the Largest GPU Financing Ever With $40 Billion Master Finance Lease](https://www.gibsondunn.com/gibson-dunn-advised-spacex-on-the-largest-gpu-financing-ever-with-40-billion-master-finance-lease/)
+
+### Think Tanks & Academic
+
+- **[Just Security]** [Russia is Still Fighting its War Against Ukraine – But it May Already Have Failed](https://www.justsecurity.org/166829/russia-war-on-ukraine-already-failed/?utm_source=rss&utm_medium=rss&utm_campaign=russia-war-on-ukraine-already-failed)
+- **[Just Security]** [Early Edition: December 4, 2026](https://www.justsecurity.org/166927/early-edition-december-4-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-4-2026)
+- **[Atlantic Council]** [NATO shouldn’t wait for consensus to counter Russian attacks](https://www.atlanticcouncil.org/dispatches/nato-shouldnt-wait-for-consensus-to-counter-russian-attacks/)
+- **[Atlantic Council]** [Russia’s war has transformed Ukraine into Europe’s newest middle power](https://www.atlanticcouncil.org/blogs/ukrainealert/russias-war-has-transformed-ukraine-into-europes-newest-middle-power/)
+- **[Atlantic Council]** [NATO’s Indo-Pacific partners are a strategic asset in countering ‘CRINK’](https://www.atlanticcouncil.org/dispatches/natos-indo-pacific-partners-are-a-strategic-asset-in-countering-crink/)
+- **[Atlantic Council]** [De Kruijf interviewed on Politico’s Brussels Playbook Podcast on US sanctions against International Criminal Court](https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-interviewed-on-politicos-brussels-playbook-podcast-on-us-sanctions-against-international-criminal-court/)
+- **[Atlantic Council]** [Lichfield and De Kruijf quoted in El Economista on legal loopholes in the US-Russia diesel deal](https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-and-de-kruijf-quoted-in-el-economista-on-legal-loopholes-in-the-us-russia-diesel-deal/)
+- **[Atlantic Council]** [Nikoladze quoted in The Dispatch on the challenges of enforcing export controls on AI chips](https://www.atlanticcouncil.org/insight-impact/in-the-news/nikoladze-quoted-in-the-dispatch-on-the-challenges-of-enforcing-export-controls-on-ai-chips/)
+- **[Atlantic Council]** [De Kruijf cited in National Security Journal on bipartisan calls for stricter export controls following Huang’s reinstatement](https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-national-security-journal-on-bipartisan-calls-for-stricter-export-controls-following-huangs-reinstatement/)
+- **[Atlantic Council]** [Chalecki quoted in Al Jazeera on potential US tariffs on Mexico](https://www.atlanticcouncil.org/insight-impact/in-the-news/chalecki-quoted-in-al-jazeera-on-potential-us-tariffs-on-mexico/)
+
+---
+
 ## 2026-12-04
 
 ### Official & Regulatory
