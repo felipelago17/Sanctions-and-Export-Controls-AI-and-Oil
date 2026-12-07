@@ -9,6 +9,36 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-07
+
+### Official & Regulatory
+
+- **[OFAC]** [Treasury Announces Fourth Round of Sanctions Modernization Actions](https://home.treasury.gov/news/press-releases/sb0705/)
+- **[OFAC]** [Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank](https://home.treasury.gov/news/press-releases/sb0702/)
+- **[OFAC]** [Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks](https://home.treasury.gov/news/press-releases/sb0699/)
+- **[OFAC]** [Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain](https://home.treasury.gov/news/press-releases/sb0697/)
+- **[OFAC]** [Operation Economic Outcast Targets Iran's Proxy Networks](https://home.treasury.gov/news/press-releases/sb0692/)
+- **[OFAC]** [Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0689/)
+- **[OFAC]** [Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0696/)
+- **[OFAC]** [Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia](https://home.treasury.gov/news/press-releases/sb0695/)
+- **[OFAC]** [Operation Economic Outcast Sanctions Eight Canadian Money Services Businesses Enabling Iranian Regime](https://home.treasury.gov/news/press-releases/sb0686/)
+- **[OFAC]** [Treasury Targets Global Scam Networks and the Corporate Infrastructure That Enables Them](https://home.treasury.gov/news/press-releases/sb0683/)
+- **[Federal Register]** [Technical Amendment to List of User Fee Airports: Adding Waterbury-Oxford Airport and Removing Two Airports (2026-12-07)](https://www.federalregister.gov/documents/2026/12/07/2026-24804/technical-amendment-to-list-of-user-fee-airports-adding-waterbury-oxford-airport-and-removing-two)
+- **[Federal Register]** [Agency Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Request for Comment; Annual Motor Vehicle and Child Restraint Compliance Information Requests (2026-12-07)](https://www.federalregister.gov/documents/2026/12/07/2026-24787/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-for)
+- **[Federal Register]** [Endangered and Threatened Wildlife and Plants; Initiation of 5-Year Reviews of Seven Northeastern Species (2026-12-07)](https://www.federalregister.gov/documents/2026/12/07/2026-24785/endangered-and-threatened-wildlife-and-plants-initiation-of-5-year-reviews-of-seven-northeastern)
+- **[Federal Register]** [Restricted Area: Fort McNair (2026-12-07)](https://www.federalregister.gov/documents/2026/12/07/2026-24780/restricted-area-fort-mcnair)
+- **[Federal Register]** [Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review; Extension of Comment Period (2026-12-07)](https://www.federalregister.gov/documents/2026/12/07/2026-24778/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and)
+- **[Federal Register]** [Nordwind Airlines, Leningradskaya Str., Building 25, Office 27.28, Khimki City, 141402, Russia; Order Renewing Temporary Denial of Export Privileges (2026-12-07)](https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Think Tanks & Academic
+
+- **[Just Security]** [Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It](https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew)
+- **[Just Security]** [Early Edition: December 7, 2026](https://www.justsecurity.org/167115/early-edition-december-7-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-7-2026)
+- **[Atlantic Council]** [As Putin tries to freeze Ukraine, Russians also face winter woes](https://www.atlanticcouncil.org/blogs/ukrainealert/as-putin-tries-to-freeze-ukraine-russians-also-face-winter-woes/)
+
+---
+
 ## 2026-12-07 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
