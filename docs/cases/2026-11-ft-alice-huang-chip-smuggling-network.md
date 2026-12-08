@@ -70,3 +70,5 @@ A Financial Times investigation reports that **Alice Huang**, a former **Megaspe
 *Case note prepared 22 November 2026. Informational only; not legal advice.*
 
 **Update (3 Dec 2026):** Jensen Huang testified publicly before the Senate Banking Committee; see the [hearing case study](2026-12-senate-banking-huang-export-controls-hearing.md).
+
+**Update (8 Dec 2026):** SDNY unsealed a superseding indictment alleging that Shuwei "Sam" Shao financed and coordinated shipments of Nvidia-GPU servers for Megaspeed and China-based customers; see [the case note](2026-12-sdny-superseding-indictment-shao-megaspeed.md). The press release does not mention Alice Huang.
