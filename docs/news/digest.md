@@ -9,6 +9,42 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-08
+
+### Official & Regulatory
+
+- **[Baker McKenzie Sanctions]** [US Agencies Issue China Business Advisory on Risks Arising from Recent State Council Decrees](https://sanctionsnews.bakermckenzie.com/us-agencies-issue-china-business-advisory-on-risks-arising-from-recent-state-council-decrees/)
+- **[OFAC]** [Operation Economic Outcast Targets Major Oil Network](https://home.treasury.gov/news/press-releases/sb0706/)
+- **[OFAC]** [Treasury Announces Fourth Round of Sanctions Modernization Actions](https://home.treasury.gov/news/press-releases/sb0705/)
+- **[OFAC]** [Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank](https://home.treasury.gov/news/press-releases/sb0702/)
+- **[OFAC]** [Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks](https://home.treasury.gov/news/press-releases/sb0699/)
+- **[OFAC]** [Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain](https://home.treasury.gov/news/press-releases/sb0697/)
+- **[OFAC]** [Operation Economic Outcast Targets Iran's Proxy Networks](https://home.treasury.gov/news/press-releases/sb0692/)
+- **[OFAC]** [Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0689/)
+- **[OFAC]** [Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0696/)
+- **[OFAC]** [Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia](https://home.treasury.gov/news/press-releases/sb0695/)
+- **[OFAC]** [Operation Economic Outcast Sanctions Eight Canadian Money Services Businesses Enabling Iranian Regime](https://home.treasury.gov/news/press-releases/sb0686/)
+- **[Federal Register]** [Regulation Customer Protection & Identification (2026-12-08)](https://www.federalregister.gov/documents/2026/12/08/2026-24896/regulation-customer-protection-and-identification)
+- **[Federal Register]** [Agency Information Collection Activities; Submission for OMB Review; Comment Request; Multiple Internal Revenue Service Information Collection Requests (2026-12-08)](https://www.federalregister.gov/documents/2026/12/08/2026-24888/agency-information-collection-activities-submission-for-omb-review-comment-request-multiple-internal)
+- **[Federal Register]** [Imposition of Special Measure Prohibiting Certain Transmittal of Funds Involving MEXC Global; Extension of Effective Date (2026-12-08)](https://www.federalregister.gov/documents/2026/12/08/2026-24887/imposition-of-special-measure-prohibiting-certain-transmittal-of-funds-involving-mexc-global)
+- **[Federal Register]** [Request for Applicants for Appointment to the Commercial Customs Operations Advisory Committee (COAC) (2026-12-08)](https://www.federalregister.gov/documents/2026/12/08/2026-24885/request-for-applicants-for-appointment-to-the-commercial-customs-operations-advisory-committee-coac)
+- **[Federal Register]** [Imposition of Nonproliferation Measures Against Foreign Persons, Including a Ban on U.S. Government Procurement; Correction (2026-12-08)](https://www.federalregister.gov/documents/2026/12/08/2026-24882/imposition-of-nonproliferation-measures-against-foreign-persons-including-a-ban-on-us-government)
+- **[Federal Register]** [Biweekly Notice; Applications and Amendments to Facility Operating Licenses and Combined Licenses Involving No Significant Hazards Considerations (2026-12-08)](https://www.federalregister.gov/documents/2026/12/08/2026-24880/biweekly-notice-applications-and-amendments-to-facility-operating-licenses-and-combined-licenses)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Think Tanks & Academic
+
+- **[Just Security]** [Ramping Up Corporate Counterintelligence](https://www.justsecurity.org/167025/ramping-up-corporate-counterintelligence/?utm_source=rss&utm_medium=rss&utm_campaign=ramping-up-corporate-counterintelligence)
+- **[Just Security]** [Early Edition: December 8, 2026](https://www.justsecurity.org/177080/early-edition-december-8-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-8-2026)
+- **[Just Security]** [Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It](https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew)
+- **[Atlantic Council]** [Ukraine’s new army chief helps stem the tide of Russia’s invasion](https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-new-army-chief-helps-stem-the-tide-of-russias-invasion/)
+- **[Atlantic Council]** [Advancing US-Taiwan emerging technology partnerships in Latin America](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/advancing-us-taiwan-emerging-technology-partnerships-in-latin-america/)
+- **[Atlantic Council]** [Not quite mercenaries: Are Russia’s foreign fighters mercenaries, combatants, or trafficking victims?](https://www.atlanticcouncil.org/dispatches/not-quite-mercenaries-are-russias-foreign-fighters-mercenaries-combatants-or-trafficking-victims/)
+- **[Atlantic Council]** [What I saw in Kyiv—and how Ukrainians want the war to end](https://www.atlanticcouncil.org/dispatches/what-i-saw-in-kyiv-and-how-ukrainians-want-the-war-to-end/)
+- **[Atlantic Council]** [Atlantic Council names Robert Peters vice president and senior director of Scowcroft Center for Strategy and Security](https://www.atlanticcouncil.org/news/press-releases/atlantic-council-names-robert-peters-vice-president-and-senior-director-of-scowcroft-center/)
+
+---
+
 ## 2026-12-08 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
