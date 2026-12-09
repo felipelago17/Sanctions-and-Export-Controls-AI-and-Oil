@@ -9,6 +9,43 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-09
+
+### Official & Regulatory
+
+- **[Baker McKenzie Sanctions]** [US Agencies Issue China Business Advisory on Risks Arising from Recent State Council Decrees](https://sanctionsnews.bakermckenzie.com/us-agencies-issue-china-business-advisory-on-risks-arising-from-recent-state-council-decrees/)
+- **[OFAC]** [Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader's Network](https://home.treasury.gov/news/press-releases/sb0708/)
+- **[OFAC]** [Operation Economic Outcast Targets Major Oil Network](https://home.treasury.gov/news/press-releases/sb0706/)
+- **[OFAC]** [Treasury Announces Fourth Round of Sanctions Modernization Actions](https://home.treasury.gov/news/press-releases/sb0705/)
+- **[OFAC]** [Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank](https://home.treasury.gov/news/press-releases/sb0702/)
+- **[OFAC]** [Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks](https://home.treasury.gov/news/press-releases/sb0699/)
+- **[OFAC]** [Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain](https://home.treasury.gov/news/press-releases/sb0697/)
+- **[OFAC]** [Operation Economic Outcast Targets Iran's Proxy Networks](https://home.treasury.gov/news/press-releases/sb0692/)
+- **[OFAC]** [Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0689/)
+- **[OFAC]** [Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0696/)
+- **[OFAC]** [Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia](https://home.treasury.gov/news/press-releases/sb0695/)
+- **[Federal Register]** [Regulatory Guide: Application and Testing of Onsite Emergency Alternating Current Power Sources in Production and Utilization Facilities (2026-12-09)](https://www.federalregister.gov/documents/2026/12/09/2026-25010/regulatory-guide-application-and-testing-of-onsite-emergency-alternating-current-power-sources-in)
+- **[Federal Register]** [Information Collection: Licenses, Certifications, and Approvals for Nuclear Power Plants (2026-12-09)](https://www.federalregister.gov/documents/2026/12/09/2026-25005/information-collection-licenses-certifications-and-approvals-for-nuclear-power-plants)
+- **[Federal Register]** [Information Collection: Reporting of Defects and Noncompliance (2026-12-09)](https://www.federalregister.gov/documents/2026/12/09/2026-25004/information-collection-reporting-of-defects-and-noncompliance)
+- **[Federal Register]** [Information Collection: Visitor Registration (2026-12-09)](https://www.federalregister.gov/documents/2026/12/09/2026-25003/information-collection-visitor-registration)
+- **[Federal Register]** [Information Collection: Physical Protection of Category 1 and 2 Quantities of Radioactive Material (2026-12-09)](https://www.federalregister.gov/documents/2026/12/09/2026-25002/information-collection-physical-protection-of-category-1-and-2-quantities-of-radioactive-material)
+- **[Federal Register]** [Information Collection: Codes and Standards (2026-12-09)](https://www.federalregister.gov/documents/2026/12/09/2026-25001/information-collection-codes-and-standards)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Law Firm Analysis
+
+- **[Gibson Dunn]** [Tory Lauterbach Interviewed by Financial Times on Demand for Data Center Energy](https://www.gibsondunn.com/tory-lauterbach-interviewed-by-financial-times-on-demand-for-data-center-energy/)
+
+### Think Tanks & Academic
+
+- **[Just Security]** [Early Edition: December 9, 2026](https://www.justsecurity.org/177705/early-edition-december-9-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-9-2026)
+- **[Just Security]** [Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It](https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew)
+- **[Atlantic Council]** [‘Skinny deals’ are the path forward for the US–Mexico economic relationship](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/skinny-deals-are-the-path-forward-for-the-us-mexico-economic-relationship/)
+- **[Atlantic Council]** [Ukraine’s new army chief helps stem the tide of Russia’s invasion](https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-new-army-chief-helps-stem-the-tide-of-russias-invasion/)
+- **[Atlantic Council]** [Advancing US-Taiwan emerging technology partnerships in Latin America](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/advancing-us-taiwan-emerging-technology-partnerships-in-latin-america/)
+
+---
+
 ## 2026-12-09 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
