@@ -49,7 +49,7 @@
 
 - The rule's text and section references were not checked.
 - The article gives 17 Feb 2027 as the licence deadline by its own count; the CTS paper also uses 17 Feb 2027.
-- **Dating:** the article cites the rule at 91 Fed. Reg. 74,970 and says it took effect on 19 Nov 2026; this repository's earlier IFR note uses 16 Nov, which may be the announcement or signature date.
+- **Dating:** the article cites the rule at 91 Fed. Reg. 74,970 and says it took effect on 19 Nov 2026; this repository's earlier IFR note uses 16 Nov, which matches the public-inspection copy noted in the DLA Piper commentary; 19 Nov appears to be the Federal Register publication date (not checked).
 - The reported Indonesian loan stall and the Finland loan details rely on the author's cited press reports.
 
 ## Sources
