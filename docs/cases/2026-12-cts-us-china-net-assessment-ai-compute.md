@@ -40,7 +40,7 @@ A fully Chinese chips; B Chinese logic with imported memory (HBM); C Chinese-des
 
 ## Contested and unverified items
 
-- Rule date: the paper gives 19 Nov 2026 for the remote-access rule; this repository's note uses 16 Nov (the interim final rule date). The difference may be publication versus signature; not resolved.
+- Rule date: the paper gives 19 Nov 2026 for the remote-access rule; this repository's note uses 16 Nov. A Cosme LLC article of 9 Dec cites the rule as published at 91 Fed. Reg. 74,970 on 19 Nov 2026 (see [Cosme note](2026-12-cosme-gpu-loans-after-remote-access-rule.md)), so 16 Nov is probably the announcement or signature date; not checked against the Federal Register.
 - Legislation: the extraction gave inconsistent answers on the MATCH Act (mentioned in one pass, not in the other). A Pillsbury alert of 8 Dec 2026 confirms a MATCH Act on semiconductor manufacturing equipment (see [Pillsbury note](2026-12-pillsbury-congress-controls-chinese-compute-chip-manufacturing.md)); whether the CTS paper cites it remains unconfirmed. The paper cites the Remote Access Security Act, the Chip Security Act and the Senate-passed Stop Stealing Our Chips Act.
 - Publication date: the paper says 3 Dec 2026; the file name carries 4 Dec.
 - All smuggling and installed-base numbers are modelled estimates.
