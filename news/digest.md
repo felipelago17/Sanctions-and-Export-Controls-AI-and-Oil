@@ -9,6 +9,46 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-10
+
+### Official & Regulatory
+
+- **[OFAC]** [Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader's Network](https://home.treasury.gov/news/press-releases/sb0708/)
+- **[OFAC]** [Operation Economic Outcast Targets Major Oil Network](https://home.treasury.gov/news/press-releases/sb0706/)
+- **[OFAC]** [Treasury Announces Fourth Round of Sanctions Modernization Actions](https://home.treasury.gov/news/press-releases/sb0705/)
+- **[OFAC]** [Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank](https://home.treasury.gov/news/press-releases/sb0702/)
+- **[OFAC]** [Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks](https://home.treasury.gov/news/press-releases/sb0699/)
+- **[OFAC]** [Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain](https://home.treasury.gov/news/press-releases/sb0697/)
+- **[OFAC]** [Operation Economic Outcast Targets Iran's Proxy Networks](https://home.treasury.gov/news/press-releases/sb0692/)
+- **[OFAC]** [Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0689/)
+- **[OFAC]** [Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0696/)
+- **[OFAC]** [Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia](https://home.treasury.gov/news/press-releases/sb0695/)
+- **[Federal Register]** [Airworthiness Directives; Airbus Helicopters (2026-12-10)](https://www.federalregister.gov/documents/2026/12/10/2026-25158/airworthiness-directives-airbus-helicopters)
+- **[Federal Register]** [Information Collection: NRC Form 850, Request for Contractor Agreement(s) (2026-12-10)](https://www.federalregister.gov/documents/2026/12/10/2026-25138/information-collection-nrc-form-850-request-for-contractor-agreements)
+- **[Federal Register]** [Information Collection: Licenses for Radiography and Radiation Safety Requirements for Radiographic Operations (2026-12-10)](https://www.federalregister.gov/documents/2026/12/10/2026-25137/information-collection-licenses-for-radiography-and-radiation-safety-requirements-for-radiographic)
+- **[Federal Register]** [Extension of a Currently Approved Information Collection: Generic Clearance for the Collection of Qualitative Feedback on Agency Service Delivery (2026-12-10)](https://www.federalregister.gov/documents/2026/12/10/2026-25132/extension-of-a-currently-approved-information-collection-generic-clearance-for-the-collection-of)
+- **[Federal Register]** [Extension of a Currently Approved Information Collection: Legacy Treasury Direct Forms (2026-12-10)](https://www.federalregister.gov/documents/2026/12/10/2026-25131/extension-of-a-currently-approved-information-collection-legacy-treasury-direct-forms)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Law Firm Analysis
+
+- **[Gibson Dunn]** [Faster Permits, Fewer Lawsuits, More Certainty: Key Takeaways and Potential Impacts under the Bipartisan American Affordability and Jobs Act (BAAJA)](https://www.gibsondunn.com/faster-permits-fewer-lawsuits-more-certainty-key-takeaways-and-potential-impacts-under-the-bipartisan-american-affordability-and-jobs-act-baaja/)
+- **[Gibson Dunn]** [DOL Finalizes Safe Harbor for Selecting 401(k) Investment Options](https://www.gibsondunn.com/dol-finalizes-safe-harbor-for-selecting-401k-investment-options/)
+- **[Gibson Dunn]** [Collin Cox Discusses Major Recent Cases, Reasons He Became a Trial Lawyer With Law360 After Being Named 2026 Trials MVP](https://www.gibsondunn.com/collin-cox-discusses-major-recent-cases-reasons-he-became-a-trial-lawyer-with-law360-after-being-named-2026-trials-mvp/)
+
+### Think Tanks & Academic
+
+- **[Just Security]** [Tracking Russia’s Eliminationist Rhetoric Against Ukraine](https://www.justsecurity.org/81789/russias-eliminationist-rhetoric-against-ukraine-a-collection/?utm_source=rss&utm_medium=rss&utm_campaign=russias-eliminationist-rhetoric-against-ukraine-a-collection)
+- **[Just Security]** [Can a Company Be Pillaged? Nationalization of Enterprises in Occupied Territory and the Updated ICRC Commentary](https://www.justsecurity.org/163665/company-pillaged-nationalization-enterprises-occupied-territory/?utm_source=rss&utm_medium=rss&utm_campaign=company-pillaged-nationalization-enterprises-occupied-territory)
+- **[Just Security]** [Early Edition: December 10, 2026](https://www.justsecurity.org/178053/early-edition-december-10-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-10-2026)
+- **[Just Security]** [Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It](https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew)
+- **[Atlantic Council]** [What Israel’s new Eisenkot government means for the region and the world](https://www.atlanticcouncil.org/dispatches/what-israels-new-eisenkot-government-means-for-the-region-and-the-world/)
+- **[Atlantic Council]** [Israel is not going to stop pursuing regime change in Iran](https://www.atlanticcouncil.org/blogs/menasource/israel-is-not-going-to-stop-pursuing-regime-change-in-iran/)
+- **[Atlantic Council]** [Ukraine is now openly mocking Putin as Russia boasts of imaginary victories](https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-opening-mocking-putin-as-russia-boasts-of-imaginary-victories/)
+- **[Atlantic Council]** [G20 Digital Assets Task Force report](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/g20-digital-assets-task-force-report/)
+
+---
+
 ## 2026-12-10 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
