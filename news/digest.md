@@ -23,6 +23,37 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 - **[OFAC]** [Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0689/)
 - **[OFAC]** [Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0696/)
 - **[OFAC]** [Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia](https://home.treasury.gov/news/press-releases/sb0695/)
+- **[Federal Register]** [Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X (2026-12-14)](https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x)
+- **[Federal Register]** [NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact (2026-12-14)](https://www.federalregister.gov/documents/2026/12/14/2026-25385/nextera-energy-duane-arnold-llc-duane-arnold-energy-center-environmental-assessment-and-finding-of)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Law Firm Analysis
+
+- **[Gibson Dunn]** [Gibson Dunn Partners Author U.K. Law and Practice Section of Chambers Energy & Infrastructure M&A 2026 Practice Guide](https://www.gibsondunn.com/gibson-dunn-partners-author-u-k-law-and-practice-section-of-chambers-energy-infrastructure-ma-2026-practice-guide/)
+- **[Gibson Dunn]** [Christopher Timura and Soo-Min Chae Author Dow Jones Risk Journal’s “After the Data Center Chip Rule, Who Knows What Matters for Licensing and Enforcement”](https://www.gibsondunn.com/christopher-timura-and-soo-min-chae-author-dow-jones-risk-journals-after-the-data-center-chip-rule-who-knows-what-matters-for-licensing-and-enforcement/)
+
+### Think Tanks & Academic
+
+- **[Just Security]** [Trump’s Third Country Deportations Bear No Resemblance to What Happened in the Munaf Case](https://www.justsecurity.org/178367/trumps-third-country-deportations-munaf/?utm_source=rss&utm_medium=rss&utm_campaign=trumps-third-country-deportations-munaf)
+- **[Atlantic Council]** [Nasdaq CEO Adena Friedman: ‘Let’s make IPOs great again’](https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/)
+- **[Atlantic Council]** [Insights and outcomes from the first island chain defense and economic security dialogue](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/insights-and-outcomes-from-the-first-island-chain-defense-and-economic-security-dialogue/)
+
+---
+
+## 2026-12-12
+
+### Official & Regulatory
+
+- **[OFAC]** [Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader's Network](https://home.treasury.gov/news/press-releases/sb0708/)
+- **[OFAC]** [Operation Economic Outcast Targets Major Oil Network](https://home.treasury.gov/news/press-releases/sb0706/)
+- **[OFAC]** [Treasury Announces Fourth Round of Sanctions Modernization Actions](https://home.treasury.gov/news/press-releases/sb0705/)
+- **[OFAC]** [Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank](https://home.treasury.gov/news/press-releases/sb0702/)
+- **[OFAC]** [Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks](https://home.treasury.gov/news/press-releases/sb0699/)
+- **[OFAC]** [Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain](https://home.treasury.gov/news/press-releases/sb0697/)
+- **[OFAC]** [Operation Economic Outcast Targets Iran's Proxy Networks](https://home.treasury.gov/news/press-releases/sb0692/)
+- **[OFAC]** [Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0689/)
+- **[OFAC]** [Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0696/)
+- **[OFAC]** [Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia](https://home.treasury.gov/news/press-releases/sb0695/)
 - **[Federal Register]** [Wabash National Corporation, Receipt of Petition for Decision of Inconsequential Noncompliance (2026-12-11)](https://www.federalregister.gov/documents/2026/12/11/2026-25266/wabash-national-corporation-receipt-of-petition-for-decision-of-inconsequential-noncompliance)
 - **[Federal Register]** [Agency Information Collection Activities; Submission for OMB Review; Comment Request; U.S. Trust and Estate Income Tax Returns and Related Forms, Schedules, Attachments, and Published Guidance (2026-12-11)](https://www.federalregister.gov/documents/2026/12/11/2026-25264/agency-information-collection-activities-submission-for-omb-review-comment-request-us-trust-and)
 - **[Federal Register]** [Agency Information Collection Activities; Submission for OMB Review; Comment Request; U.S. Individual Income Tax Returns and Related Forms, Schedules, Attachments, and Published Guidance (2026-12-11)](https://www.federalregister.gov/documents/2026/12/11/2026-25262/agency-information-collection-activities-submission-for-omb-review-comment-request-us-individual)
