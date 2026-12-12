@@ -9,6 +9,53 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-12
+
+### Official & Regulatory
+
+- **[OFAC]** [Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader's Network](https://home.treasury.gov/news/press-releases/sb0708/)
+- **[OFAC]** [Operation Economic Outcast Targets Major Oil Network](https://home.treasury.gov/news/press-releases/sb0706/)
+- **[OFAC]** [Treasury Announces Fourth Round of Sanctions Modernization Actions](https://home.treasury.gov/news/press-releases/sb0705/)
+- **[OFAC]** [Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank](https://home.treasury.gov/news/press-releases/sb0702/)
+- **[OFAC]** [Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks](https://home.treasury.gov/news/press-releases/sb0699/)
+- **[OFAC]** [Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain](https://home.treasury.gov/news/press-releases/sb0697/)
+- **[OFAC]** [Operation Economic Outcast Targets Iran's Proxy Networks](https://home.treasury.gov/news/press-releases/sb0692/)
+- **[OFAC]** [Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0689/)
+- **[OFAC]** [Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0696/)
+- **[OFAC]** [Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia](https://home.treasury.gov/news/press-releases/sb0695/)
+- **[Federal Register]** [Wabash National Corporation, Receipt of Petition for Decision of Inconsequential Noncompliance (2026-12-11)](https://www.federalregister.gov/documents/2026/12/11/2026-25266/wabash-national-corporation-receipt-of-petition-for-decision-of-inconsequential-noncompliance)
+- **[Federal Register]** [Agency Information Collection Activities; Submission for OMB Review; Comment Request; U.S. Trust and Estate Income Tax Returns and Related Forms, Schedules, Attachments, and Published Guidance (2026-12-11)](https://www.federalregister.gov/documents/2026/12/11/2026-25264/agency-information-collection-activities-submission-for-omb-review-comment-request-us-trust-and)
+- **[Federal Register]** [Agency Information Collection Activities; Submission for OMB Review; Comment Request; U.S. Individual Income Tax Returns and Related Forms, Schedules, Attachments, and Published Guidance (2026-12-11)](https://www.federalregister.gov/documents/2026/12/11/2026-25262/agency-information-collection-activities-submission-for-omb-review-comment-request-us-individual)
+- **[Federal Register]** [Public Land Order No. 7968; John R. Fox Range, Fort Huachuca Withdrawal, Arizona (2026-12-11)](https://www.federalregister.gov/documents/2026/12/11/2026-25260/public-land-order-no-7968-john-r-fox-range-fort-huachuca-withdrawal-arizona)
+- **[Federal Register]** [Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program (2026-12-11)](https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the)
+- **[Federal Register]** [Endangered and Threatened Species; Notice of Initiation of a 5-Year Review of the Central South Pacific and Central West Pacific Distinct Population Segments of Green Sea Turtles (Chelonia mydas) (2026-12-11)](https://www.federalregister.gov/documents/2026/12/11/2026-25254/endangered-and-threatened-species-notice-of-initiation-of-a-5-year-review-of-the-central-south)
+- **[Federal Register]** [Agency Information Collection Activities: Submission to OMB for Review and Approval; Public Comment Request; Rural Health Network Development Program Performance Improvement and Measurement System, OMB No. 0906-0010-Revision (2026-12-11)](https://www.federalregister.gov/documents/2026/12/11/2026-25253/agency-information-collection-activities-submission-to-omb-for-review-and-approval-public-comment)
+- **[Federal Register]** [Agency Information Collection Activities: Proposed Collection: Public Comment Request; Information Collection Request Title: Rural Communities Opioid Response Program Updated Performance Measures, OMB No. 0906-XXXX-New (2026-12-11)](https://www.federalregister.gov/documents/2026/12/11/2026-25252/agency-information-collection-activities-proposed-collection-public-comment-request-information)
+- **[Federal Register]** [Special Local Regulation; Protestant Cay, St. Croix, USVI (2026-12-11)](https://www.federalregister.gov/documents/2026/12/11/2026-25251/special-local-regulation-protestant-cay-st-croix-usvi)
+- **[Federal Register]** [Fiscal Year (FY) 2026 Accelerating Innovative Mobility Program (2026-12-11)](https://www.federalregister.gov/documents/2026/12/11/2026-25250/fiscal-year-fy-2026-accelerating-innovative-mobility-program)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Law Firm Analysis
+
+- **[Gibson Dunn]** [Gibson Dunn Partners Author U.K. Law and Practice Section of Chambers Energy & Infrastructure M&A 2026 Practice Guide](https://www.gibsondunn.com/gibson-dunn-partners-author-u-k-law-and-practice-section-of-chambers-energy-infrastructure-ma-2026-practice-guide/)
+- **[Gibson Dunn]** [Christopher Timura and Soo-Min Chae Author Dow Jones Risk Journal’s “After the Data Center Chip Rule, Who Knows What Matters for Licensing and Enforcement”](https://www.gibsondunn.com/christopher-timura-and-soo-min-chae-author-dow-jones-risk-journals-after-the-data-center-chip-rule-who-knows-what-matters-for-licensing-and-enforcement/)
+
+### Think Tanks & Academic
+
+- **[Just Security]** [Trump’s Third Country Deportations Bear No Resemblance to What Happened in the Munaf Case](https://www.justsecurity.org/178367/trumps-third-country-deportations-munaf/?utm_source=rss&utm_medium=rss&utm_campaign=trumps-third-country-deportations-munaf)
+- **[Just Security]** [Guantanamo Dispatches](https://www.justsecurity.org/160761/guantanamo-dispatches/?utm_source=rss&utm_medium=rss&utm_campaign=guantanamo-dispatches)
+- **[Just Security]** [Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It](https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew)
+- **[Just Security]** [Tracking Russia’s Eliminationist Rhetoric Against Ukraine](https://www.justsecurity.org/81789/russias-eliminationist-rhetoric-against-ukraine-a-collection/?utm_source=rss&utm_medium=rss&utm_campaign=russias-eliminationist-rhetoric-against-ukraine-a-collection)
+- **[Atlantic Council]** [Nasdaq CEO Adena Friedman: ‘Let’s make IPOs great again’](https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/)
+- **[Atlantic Council]** [Insights and outcomes from the first island chain defense and economic security dialogue](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/insights-and-outcomes-from-the-first-island-chain-defense-and-economic-security-dialogue/)
+- **[Atlantic Council]** [US Senator Chris Coons: Fixing trade relationships with allies is the ‘first job’ for the new Congress](https://www.atlanticcouncil.org/news/transcripts/us-senator-chris-coons-fixing-trade-relationships-with-allies-is-the-first-job-for-the-new-congress/)
+- **[Atlantic Council]** [What Israel’s new Eisenkot government means for the region and the world](https://www.atlanticcouncil.org/dispatches/what-israels-new-eisenkot-government-means-for-the-region-and-the-world/)
+- **[Atlantic Council]** [Israel is not going to stop pursuing regime change in Iran](https://www.atlanticcouncil.org/blogs/menasource/israel-is-not-going-to-stop-pursuing-regime-change-in-iran/)
+- **[Atlantic Council]** [Ukraine is now openly mocking Putin as Russia boasts of imaginary victories](https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-opening-mocking-putin-as-russia-boasts-of-imaginary-victories/)
+- **[Atlantic Council]** [G20 Digital Assets Task Force report](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/g20-digital-assets-task-force-report/)
+
+---
+
 ## 2026-12-11 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
