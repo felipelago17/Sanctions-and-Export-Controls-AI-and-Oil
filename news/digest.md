@@ -9,6 +9,37 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-15
+
+### Official & Regulatory
+
+- **[OFAC]** [Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader's Network](https://home.treasury.gov/news/press-releases/sb0708/)
+- **[OFAC]** [Operation Economic Outcast Targets Major Oil Network](https://home.treasury.gov/news/press-releases/sb0706/)
+- **[OFAC]** [Treasury Announces Fourth Round of Sanctions Modernization Actions](https://home.treasury.gov/news/press-releases/sb0705/)
+- **[OFAC]** [Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank](https://home.treasury.gov/news/press-releases/sb0702/)
+- **[OFAC]** [Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks](https://home.treasury.gov/news/press-releases/sb0699/)
+- **[OFAC]** [Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain](https://home.treasury.gov/news/press-releases/sb0697/)
+- **[OFAC]** [Operation Economic Outcast Targets Iran's Proxy Networks](https://home.treasury.gov/news/press-releases/sb0692/)
+- **[OFAC]** [Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0689/)
+- **[OFAC]** [Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia](https://home.treasury.gov/news/press-releases/sb0695/)
+- **[OFAC]** [Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0696/)
+- **[Federal Register]** [Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X (2026-12-14)](https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x)
+- **[Federal Register]** [NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact (2026-12-14)](https://www.federalregister.gov/documents/2026/12/14/2026-25385/nextera-energy-duane-arnold-llc-duane-arnold-energy-center-environmental-assessment-and-finding-of)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Think Tanks & Academic
+
+- **[Just Security]** [Beyond the Purse: How Congress Can Restrain Trump’s War with Iran](https://www.justsecurity.org/177239/how-congress-end-trump-war-iran/?utm_source=rss&utm_medium=rss&utm_campaign=how-congress-end-trump-war-iran)
+- **[Just Security]** [Beyond Chips: What U.S.-Taiwan Export-Control Alignment Should Mean for AI Compute](https://www.justsecurity.org/167262/washington-taiwan-export-control-ai-chips/?utm_source=rss&utm_medium=rss&utm_campaign=washington-taiwan-export-control-ai-chips)
+- **[Just Security]** [Chasing a Deal on the Russia-Ukraine War](https://www.justsecurity.org/178444/chasing-deal-russia-ukraine-war/?utm_source=rss&utm_medium=rss&utm_campaign=chasing-deal-russia-ukraine-war)
+- **[Just Security]** [Early Edition: December 14, 2026](https://www.justsecurity.org/178661/early-edition-december-14-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-14-2026)
+- **[Just Security]** [Collection: The Iran War](https://www.justsecurity.org/114556/collection-israel-iran-conflict/?utm_source=rss&utm_medium=rss&utm_campaign=collection-israel-iran-conflict)
+- **[Atlantic Council]** [Washington fears learning the wrong lessons from Ukraine. Here are the right ones.](https://www.atlanticcouncil.org/blogs/ukrainealert/washington-fears-learning-the-wrong-lessons-from-ukraine-here-are-the-right-ones/)
+- **[Atlantic Council]** [A practical agenda for US-Brazil trade and investment—beyond tariffs](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/a-practical-agenda-for-us-brazil-trade-and-investment-beyond-tariffs/)
+- **[Atlantic Council]** [Algeria, the reluctant middle power](https://www.atlanticcouncil.org/blogs/menasource/algeria-the-reluctant-middle-power/)
+
+---
+
 ## 2026-12-15 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
