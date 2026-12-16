@@ -35,7 +35,7 @@ This section tracks the intersection of the EAR and OFAC sanctions with frontier
 | Frontier model licensing policy comparison (US / EU / UK / China) | Planned |
 | AI-in-defence dual-use classification analysis | Planned |
 | Enforcement cases — AI deemed-export actions | Planned |
-| Open-weight model export control analysis | Planned |
+| Open-weight model export control analysis | Started — see [Open-Source vs Open-Weight synthesis](../cases/2026-12-open-source-vs-open-weight-export-controls-synthesis.md) |
 
 ---
 
