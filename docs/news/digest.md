@@ -9,6 +9,46 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-16
+
+### Official & Regulatory
+
+- **[OFAC]** [Treasury Targets Enablers of Human Trafficking and Scam Compounds](https://home.treasury.gov/news/press-releases/sb0711/)
+- **[OFAC]** [Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader's Network](https://home.treasury.gov/news/press-releases/sb0708/)
+- **[OFAC]** [Operation Economic Outcast Targets Major Oil Network](https://home.treasury.gov/news/press-releases/sb0706/)
+- **[OFAC]** [Treasury Announces Fourth Round of Sanctions Modernization Actions](https://home.treasury.gov/news/press-releases/sb0705/)
+- **[OFAC]** [Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank](https://home.treasury.gov/news/press-releases/sb0702/)
+- **[OFAC]** [Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks](https://home.treasury.gov/news/press-releases/sb0699/)
+- **[OFAC]** [Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain](https://home.treasury.gov/news/press-releases/sb0697/)
+- **[OFAC]** [Operation Economic Outcast Targets Iran's Proxy Networks](https://home.treasury.gov/news/press-releases/sb0692/)
+- **[OFAC]** [Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0689/)
+- **[OFAC]** [Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia](https://home.treasury.gov/news/press-releases/sb0695/)
+- **[Federal Register]** [Implementation of the Executive Order Entitled “Zero-Based Regulatory Budgeting to Unleash American Energy” (2026-12-15)](https://www.federalregister.gov/documents/2026/12/15/2026-25535/implementation-of-the-executive-order-entitled-zero-based-regulatory-budgeting-to-unleash-american)
+- **[Federal Register]** [Proposed Collection; Comment Request (2026-12-15)](https://www.federalregister.gov/documents/2026/12/15/2026-25529/proposed-collection-comment-request)
+- **[Federal Register]** [Proposed Collection; Comment Request (2026-12-15)](https://www.federalregister.gov/documents/2026/12/15/2026-25523/proposed-collection-comment-request)
+- **[Federal Register]** [Proposed Collection; Comment Request (2026-12-15)](https://www.federalregister.gov/documents/2026/12/15/2026-25521/proposed-collection-comment-request)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Law Firm Analysis
+
+- **[Gibson Dunn]** [UK Public M&A: The Year in a Minute (December 2026)](https://www.gibsondunn.com/uk-public-ma-the-year-in-a-minute-december-2026/)
+- **[Gibson Dunn]** [Jeff Wall Discusses Biggest Victories and Proudest Moments of Past Year With Law360 After Being Named 2026 Appellate MVP](https://www.gibsondunn.com/jeff-wall-discusses-biggest-victories-and-proudest-moments-of-past-year-with-law360-after-being-named-2026-appellate-mvp/)
+
+### Think Tanks & Academic
+
+- **[Just Security]** [Kelly v. Hegseth and the Speech Rights of Two Million Military Retirees](https://www.justsecurity.org/178791/kelly-v-hegseth-military-retirees/?utm_source=rss&utm_medium=rss&utm_campaign=kelly-v-hegseth-military-retirees)
+- **[Just Security]** [Global Voters Are Not Abandoning Democracy: They Want It to Deliver.](https://www.justsecurity.org/178332/global-voters-leadership-democracy-elections/?utm_source=rss&utm_medium=rss&utm_campaign=global-voters-leadership-democracy-elections)
+- **[Just Security]** [Early Edition: December 15, 2026](https://www.justsecurity.org/178846/early-edition-december-15-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-15-2026)
+- **[Just Security]** [Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It](https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew)
+- **[Just Security]** [Guantanamo Dispatches: A Dozen Officers Chosen for First Capital Trial by Military Commission at Guantanamo](https://www.justsecurity.org/178981/dozen-officers-jury-uss-cole-trial/?utm_source=rss&utm_medium=rss&utm_campaign=dozen-officers-jury-uss-cole-trial)
+- **[Just Security]** [Guantanamo Dispatches: Judge Forecasts the USS Cole Bombing Trial Will Take a Year](https://www.justsecurity.org/178873/uss-cole-bombing-trial-will-take-year/?utm_source=rss&utm_medium=rss&utm_campaign=uss-cole-bombing-trial-will-take-year)
+- **[Atlantic Council]** [Putin just confirmed at G20 that he has no interest whatsoever in peace](https://www.atlanticcouncil.org/blogs/ukrainealert/putin-just-confirmed-at-g20-that-he-has-no-interest-whatsoever-in-peace/)
+- **[Atlantic Council]** [Western leaders must overcome their fear of Russian defeat in Ukraine](https://www.atlanticcouncil.org/blogs/ukrainealert/western-leaders-must-overcome-their-fear-of-russian-defeat-in-ukraine/)
+- **[Atlantic Council]** [Washington fears learning the wrong lessons from Ukraine. Here are the right ones.](https://www.atlanticcouncil.org/blogs/ukrainealert/washington-fears-learning-the-wrong-lessons-from-ukraine-here-are-the-right-ones/)
+- **[Atlantic Council]** [A practical agenda for US-Brazil trade and investment—beyond tariffs](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/a-practical-agenda-for-us-brazil-trade-and-investment-beyond-tariffs/)
+
+---
+
 ## 2026-12-16 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
