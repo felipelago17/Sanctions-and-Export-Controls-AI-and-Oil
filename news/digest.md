@@ -9,6 +9,47 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-16
+
+### Official & Regulatory
+
+- **[OFAC]** [Treasury Sanctions Corruption-Fueled Bahamian Drug Trafficking Network Threatening the United States](https://home.treasury.gov/news/press-releases/sb0716/)
+- **[OFAC]** [Treasury Targets Enablers of Human Trafficking and Scam Compounds](https://home.treasury.gov/news/press-releases/sb0711/)
+- **[OFAC]** [Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader's Network](https://home.treasury.gov/news/press-releases/sb0708/)
+- **[OFAC]** [Operation Economic Outcast Targets Major Oil Network](https://home.treasury.gov/news/press-releases/sb0706/)
+- **[OFAC]** [Treasury Announces Fourth Round of Sanctions Modernization Actions](https://home.treasury.gov/news/press-releases/sb0705/)
+- **[OFAC]** [Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank](https://home.treasury.gov/news/press-releases/sb0702/)
+- **[OFAC]** [Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks](https://home.treasury.gov/news/press-releases/sb0699/)
+- **[OFAC]** [Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain](https://home.treasury.gov/news/press-releases/sb0697/)
+- **[OFAC]** [Operation Economic Outcast Targets Iran's Proxy Networks](https://home.treasury.gov/news/press-releases/sb0692/)
+- **[OFAC]** [Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0689/)
+- **[Federal Register]** [Airworthiness Directives; Airbus Helicopters (2026-12-16)](https://www.federalregister.gov/documents/2026/12/16/2026-25639/airworthiness-directives-airbus-helicopters)
+- **[Federal Register]** [Air Plan Approval; Kentucky; 2008 8-Hour Ozone NAAQS Second Maintenance Plan for the Kentucky Portion of the Cincinnati-Hamilton Area (2026-12-16)](https://www.federalregister.gov/documents/2026/12/16/2026-25625/air-plan-approval-kentucky-2008-8-hour-ozone-naaqs-second-maintenance-plan-for-the-kentucky-portion)
+- **[Federal Register]** [Certain Aluminum Foil From the Sultanate of Oman: Preliminary Results of Countervailing Duty Administrative Review; 2024 (2026-12-16)](https://www.federalregister.gov/documents/2026/12/16/2026-25621/certain-aluminum-foil-from-the-sultanate-of-oman-preliminary-results-of-countervailing-duty)
+- **[Federal Register]** [Agency Information Collection Activities; Proposed Collection; Comment Request; TrumpIRA.gov Provider Data Collection (2026-12-16)](https://www.federalregister.gov/documents/2026/12/16/2026-25620/agency-information-collection-activities-proposed-collection-comment-request-trumpiragov-provider)
+- **[Federal Register]** [Agency Information Collection Activity Under OMB Review: 49 U.S.C. 5317 New Freedom Program (2026-12-16)](https://www.federalregister.gov/documents/2026/12/16/2026-25618/agency-information-collection-activity-under-omb-review-49-usc-5317-new-freedom-program)
+- **[Federal Register]** [Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights (2026-12-16)](https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights)
+- **[Federal Register]** [Agency Information Collection Activity Under OMB Review: 49 U.S.C. 5307 Urbanized Area Formula Program (2026-12-16)](https://www.federalregister.gov/documents/2026/12/16/2026-25616/agency-information-collection-activity-under-omb-review-49-usc-5307-urbanized-area-formula-program)
+- **[Federal Register]** [Notice of Public Meeting of the Oklahoma Advisory Committee (2026-12-16)](https://www.federalregister.gov/documents/2026/12/16/2026-25615/notice-of-public-meeting-of-the-oklahoma-advisory-committee)
+- **[Federal Register]** [Notice of Public Meeting of the Wisconsin Advisory Committee to the U.S. Commission on Civil Rights (2026-12-16)](https://www.federalregister.gov/documents/2026/12/16/2026-25614/notice-of-public-meeting-of-the-wisconsin-advisory-committee-to-the-us-commission-on-civil-rights)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Law Firm Analysis
+
+- **[Gibson Dunn]** [UK Public M&A: The Year in a Minute (December 2026)](https://www.gibsondunn.com/uk-public-ma-the-year-in-a-minute-december-2026/)
+- **[Gibson Dunn]** [Jeff Wall Discusses Biggest Victories and Proudest Moments of Past Year With Law360 After Being Named 2026 Appellate MVP](https://www.gibsondunn.com/jeff-wall-discusses-biggest-victories-and-proudest-moments-of-past-year-with-law360-after-being-named-2026-appellate-mvp/)
+
+### Think Tanks & Academic
+
+- **[Just Security]** [Ukraine’s Anti-Corruption Watchdogs Face Rising Pressure as Winter Sets In](https://www.justsecurity.org/178997/ukraines-anti-corruption-watchdogs-pressure/?utm_source=rss&utm_medium=rss&utm_campaign=ukraines-anti-corruption-watchdogs-pressure)
+- **[Just Security]** [Early Edition: December 16, 2026](https://www.justsecurity.org/179053/early-edition-december-16-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-16-2026)
+- **[Just Security]** [Kelly v. Hegseth and the Speech Rights of Two Million Military Retirees](https://www.justsecurity.org/178791/kelly-v-hegseth-military-retirees/?utm_source=rss&utm_medium=rss&utm_campaign=kelly-v-hegseth-military-retirees)
+- **[Just Security]** [Global Voters Are Not Abandoning Democracy: They Want It to Deliver.](https://www.justsecurity.org/178332/global-voters-leadership-democracy-elections/?utm_source=rss&utm_medium=rss&utm_campaign=global-voters-leadership-democracy-elections)
+- **[Atlantic Council]** [Putin just confirmed at G20 that he has no interest whatsoever in peace](https://www.atlanticcouncil.org/blogs/ukrainealert/putin-just-confirmed-at-g20-that-he-has-no-interest-whatsoever-in-peace/)
+- **[Atlantic Council]** [Western leaders must overcome their fear of Russian defeat in Ukraine](https://www.atlanticcouncil.org/blogs/ukrainealert/western-leaders-must-overcome-their-fear-of-russian-defeat-in-ukraine/)
+
+---
+
 ## 2026-12-16 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
