@@ -49,13 +49,13 @@ For compliance teams the practical risk is shifting from export licensing of wei
 ## Sources
 
 - User-supplied synthesis, "Open-Source vs Open-Weight AI Models" (rev. 1, 16 December 2026).
-- House Homeland Security Committee, joint investigation announcement, 29 April 2026: https://homeland.house.gov/2026/04/29/chairmen-garbarino-moolenaar-announce-joint-investigation-into-national-security-risks-posed-by-prc-ai-models/
-- The Record, report on the joint House report: https://therecord.media/chinese-open-weight-ai-use-by-us-companies-house-investigation
-- The New Stack, 11 December 2026: https://thenewstack.io/trace-act-chinese-open-weight/
-- Crypto Briefing on the TRACE Act and SAFE AI Act: https://cryptobriefing.com/fire-warns-safe-ai-trace-acts-open-source/
-- UK AISI, "How Far Behind the Frontier are Leading Open Weight Models on Cyber?": https://aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber
-- UK AISI, Kimi K3.1 Pro post: https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
-- NIST, UK AISI and CAISI assessment of Kimi K3: https://www.nist.gov/news-events/news/2026/07/uk-aisi-caisi-preliminary-assessment-kimi-k3s-cyber-capabilities
+- House Homeland Security Committee, joint investigation announcement, 29 April 2026
+- The Record, report on the joint House report
+- The New Stack, 11 December 2026
+- Crypto Briefing on the TRACE Act and SAFE AI Act
+- UK AISI, "How Far Behind the Frontier are Leading Open Weight Models on Cyber?"
+- UK AISI, Kimi K3.1 Pro post
+- NIST, UK AISI and CAISI assessment of Kimi K3
 - Press on China's Announcement No. 48 of 2026 (Crypto Briefing, EqualOcean, Let's Data Science).
 
 *Informational only; not legal advice.*
