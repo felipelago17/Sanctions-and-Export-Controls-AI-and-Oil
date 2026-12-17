@@ -9,6 +9,37 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-17
+
+### Official & Regulatory
+
+- **[OFAC]** [Treasury Sanctions Corruption-Fueled Bahamian Drug Trafficking Network Threatening the United States](https://home.treasury.gov/news/press-releases/sb0716/)
+- **[OFAC]** [Treasury Targets Enablers of Human Trafficking and Scam Compounds](https://home.treasury.gov/news/press-releases/sb0711/)
+- **[OFAC]** [Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader's Network](https://home.treasury.gov/news/press-releases/sb0708/)
+- **[OFAC]** [Operation Economic Outcast Targets Major Oil Network](https://home.treasury.gov/news/press-releases/sb0706/)
+- **[OFAC]** [Treasury Announces Fourth Round of Sanctions Modernization Actions](https://home.treasury.gov/news/press-releases/sb0705/)
+- **[OFAC]** [Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank](https://home.treasury.gov/news/press-releases/sb0702/)
+- **[OFAC]** [Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks](https://home.treasury.gov/news/press-releases/sb0699/)
+- **[OFAC]** [Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain](https://home.treasury.gov/news/press-releases/sb0697/)
+- **[OFAC]** [Operation Economic Outcast Targets Iran's Proxy Networks](https://home.treasury.gov/news/press-releases/sb0692/)
+- **[OFAC]** [Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0689/)
+- **[Federal Register]** [Safety Zone; Bodega Bay Bar Closure, Bodega Bay, CA (2026-12-17)](https://www.federalregister.gov/documents/2026/12/17/2026-25760/safety-zone-bodega-bay-bar-closure-bodega-bay-ca)
+- **[Federal Register]** [Termination of the Designation of Sudan for Temporary Protected Status (2026-12-17)](https://www.federalregister.gov/documents/2026/12/17/2026-25758/termination-of-the-designation-of-sudan-for-temporary-protected-status)
+- **[Federal Register]** [Transportation Management Systems Data Translation Tool; Request for Information (2026-12-17)](https://www.federalregister.gov/documents/2026/12/17/2026-25729/transportation-management-systems-data-translation-tool-request-for-information)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Think Tanks & Academic
+
+- **[Just Security]** [Another Russian Demand to Stymie the Peace Process?](https://www.justsecurity.org/179135/russian-demand-europe-peace-process/?utm_source=rss&utm_medium=rss&utm_campaign=russian-demand-europe-peace-process)
+- **[Just Security]** [Early Edition: December 17, 2026](https://www.justsecurity.org/179308/early-edition-december-17-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-17-2026)
+- **[Just Security]** [Ukraine’s Anti-Corruption Watchdogs Face Rising Pressure as Winter Sets In](https://www.justsecurity.org/178997/ukraines-anti-corruption-watchdogs-pressure/?utm_source=rss&utm_medium=rss&utm_campaign=ukraines-anti-corruption-watchdogs-pressure)
+- **[Just Security]** [Early Edition: December 16, 2026](https://www.justsecurity.org/179053/early-edition-december-16-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-16-2026)
+- **[Just Security]** [Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It](https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew)
+- **[Atlantic Council]** [How the US, South Korea, and Japan can cooperate more effectively in Northeast Asia](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/how-the-us-south-korea-and-japan-can-cooperate-more-effectively-in-northeast-asia/)
+- **[Atlantic Council]** [The G20 lives to fight another day](https://www.atlanticcouncil.org/dispatches/the-g20-lives-to-fight-another-day/)
+
+---
+
 ## 2026-12-17 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
