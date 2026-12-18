@@ -9,6 +9,45 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-18
+
+### Official & Regulatory
+
+- **[OFAC]** [Treasury Sanctions Corruption-Fueled Bahamian Drug Trafficking Network Threatening the United States](https://home.treasury.gov/news/press-releases/sb0716/)
+- **[OFAC]** [Treasury Targets Enablers of Human Trafficking and Scam Compounds](https://home.treasury.gov/news/press-releases/sb0711/)
+- **[OFAC]** [Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader's Network](https://home.treasury.gov/news/press-releases/sb0708/)
+- **[OFAC]** [Operation Economic Outcast Targets Major Oil Network](https://home.treasury.gov/news/press-releases/sb0706/)
+- **[OFAC]** [Treasury Announces Fourth Round of Sanctions Modernization Actions](https://home.treasury.gov/news/press-releases/sb0705/)
+- **[OFAC]** [Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank](https://home.treasury.gov/news/press-releases/sb0702/)
+- **[OFAC]** [Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks](https://home.treasury.gov/news/press-releases/sb0699/)
+- **[OFAC]** [Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain](https://home.treasury.gov/news/press-releases/sb0697/)
+- **[OFAC]** [Operation Economic Outcast Targets Iran's Proxy Networks](https://home.treasury.gov/news/press-releases/sb0692/)
+- **[OFAC]** [Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels](https://home.treasury.gov/news/press-releases/sb0689/)
+- **[Federal Register]** [Trump Accounts (2026-12-18)](https://www.federalregister.gov/documents/2026/12/18/2026-25927/trump-accounts)
+- **[Federal Register]** [Trump Accounts; Correction (2026-12-18)](https://www.federalregister.gov/documents/2026/12/18/2026-25926/trump-accounts-correction)
+- **[Federal Register]** [Management of Federal Agency Disbursements (2026-12-18)](https://www.federalregister.gov/documents/2026/12/18/2026-25864/management-of-federal-agency-disbursements)
+- **[Federal Register]** [Certain Aluminum Foil From the Republic of Türkiye: Amended Final Results of Antidumping Duty Administrative Review; 2023-2024 (2026-12-18)](https://www.federalregister.gov/documents/2026/12/18/2026-25835/certain-aluminum-foil-from-the-republic-of-trkiye-amended-final-results-of-antidumping-duty)
+- **[Federal Register]** [NextEra Energy Seabrook, LLC; Seabrook Independent Spent Fuel Storage Installation; Exemption (2026-12-18)](https://www.federalregister.gov/documents/2026/12/18/2026-25832/nextera-energy-seabrook-llc-seabrook-independent-spent-fuel-storage-installation-exemption)
+- **[Federal Register]** [Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the San Francisco Marina Improvement and Remediation Project in San Francisco Bay, California (2026-12-18)](https://www.federalregister.gov/documents/2026/12/18/2026-25831/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Law Firm Analysis
+
+- **[ExportLawBlog (Clif Burns)]** [Deep and inscrutable singular Name](https://www.exportlawblog.com/archives/9698)
+- **[Gibson Dunn]** [Kevin Masuda and Benyamin Ross Named to Variety’s Dealmakers 2026 List](https://www.gibsondunn.com/kevin-masuda-and-benyamin-ross-named-to-varietys-dealmakers-2026-list/)
+
+### Think Tanks & Academic
+
+- **[Just Security]** [Early Edition: December 18, 2026](https://www.justsecurity.org/179779/early-edition-december-18-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-18-2026)
+- **[Just Security]** [The ITAR Needs a Capability Test, Not an “Autonomy” Test](https://www.justsecurity.org/166640/itar-capability-test-autonomous-technology/?utm_source=rss&utm_medium=rss&utm_campaign=itar-capability-test-autonomous-technology)
+- **[Just Security]** [Another Russian Demand to Stymie the Peace Process?](https://www.justsecurity.org/179135/russian-demand-europe-peace-process/?utm_source=rss&utm_medium=rss&utm_campaign=russian-demand-europe-peace-process)
+- **[Just Security]** [Early Edition: December 17, 2026](https://www.justsecurity.org/179308/early-edition-december-17-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-17-2026)
+- **[Atlantic Council]** [More than 400 incidents this year alone confirm: Russia is at war with Europe](https://www.atlanticcouncil.org/dispatches/more-than-400-incidents-this-year-alone-confirm-russia-is-at-war-with-europe/)
+- **[Atlantic Council]** [Ukraine’s innovative defense of critical infrastructure offers important lessons](https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-innovative-defense-of-critical-infrastructure-offers-important-lessons/)
+- **[Atlantic Council]** [Ten questions shaping 2027 in Latin America and the Caribbean](https://www.atlanticcouncil.org/commentary/spotlight/ten-questions-shaping-2027-in-latin-america-and-the-caribbean/)
+
+---
+
 ## 2026-12-18 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
