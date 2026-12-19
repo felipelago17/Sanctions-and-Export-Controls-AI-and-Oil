@@ -9,6 +9,34 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-19
+
+### Official & Regulatory
+
+- **[Federal Register]** [Fisheries of the Northeastern United States; Framework Adjustments to Northeast Multispecies, Monkfish, Northeast Skate Complex, and Atlantic Herring Fisheries; 2025 Essential Fish Habitat Designations (2026-12-21)](https://www.federalregister.gov/documents/2026/12/21/2026-25965/fisheries-of-the-northeastern-united-states-framework-adjustments-to-northeast-multispecies-monkfish)
+- **[Federal Register]** [Atlantic Highly Migratory Species; Pelagic and Demersal Indicator Species Regulations (2026-12-21)](https://www.federalregister.gov/documents/2026/12/21/2026-25963/atlantic-highly-migratory-species-pelagic-and-demersal-indicator-species-regulations)
+- **[Federal Register]** [Reef Fish Fishery of the Gulf of America; Partial Holdback of Commercial Quota for the Deep-Water Grouper Complex (2026-12-21)](https://www.federalregister.gov/documents/2026/12/21/2026-25959/reef-fish-fishery-of-the-gulf-of-america-partial-holdback-of-commercial-quota-for-the-deep-water)
+- **[Federal Register]** [Duke Energy Progress, LLC.; Brunswick Steam Electric Plant, Units 1 and 2; Subsequent License Renewal Application (2026-12-21)](https://www.federalregister.gov/documents/2026/12/21/2026-25952/duke-energy-progress-llc-brunswick-steam-electric-plant-units-1-and-2-subsequent-license-renewal)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Law Firm Analysis
+
+- **[Gibson Dunn]** [Gibson Dunn Advised Lenders on Kuwait’s Largest Private Sector Power and Water Project](https://www.gibsondunn.com/gibson-dunn-advised-lenders-on-kuwaits-largest-private-sector-power-and-water-project/)
+
+### Think Tanks & Academic
+
+- **[Just Security]** [Early Edition: December 18, 2026](https://www.justsecurity.org/179779/early-edition-december-18-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-18-2026)
+- **[Atlantic Council]** [Slovakia’s national interests could bring it closer to Ukraine](https://www.atlanticcouncil.org/dispatches/slovakias-national-interests-could-bring-it-closer-to-ukraine/)
+- **[Atlantic Council]** [US-Brazil trade has more potential than tariffs suggest](https://www.atlanticcouncil.org/dispatches/us-brazil-trade-has-more-potential-than-tariffs-suggest/)
+- **[Atlantic Council]** [Bolivia’s prosperity proved fragile](https://www.atlanticcouncil.org/in-depth-research-reports/report/bolivias-prosperity-proved-fragile/)
+- **[Atlantic Council]** [The US-South Korean civil nuclear alliance](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/the-us-south-korean-civil-nuclear-alliance/)
+- **[Atlantic Council]** [Mark joined KQED on the global memory chip storage due to AI](https://www.atlanticcouncil.org/insight-impact/in-the-news/mark-joined-kqed-on-the-global-memory-chip-storage-due-to-ai/)
+- **[Atlantic Council]** [Yin quoted in South Shore Press on further chip legislation leading Beijing to reinstate export controls](https://www.atlanticcouncil.org/insight-impact/in-the-news/yin-quoted-in-south-shore-press-on-further-chip-legislation-leading-beijing-to-reinstate-export-controls/)
+- **[Atlantic Council]** [Senator Coons at the Transatlantic Forum cited in Wall Street Journal on the bipartisan consensus needed to rein in tariffs](https://www.atlanticcouncil.org/insight-impact/in-the-news/senator-coons-at-the-transatlantic-forum-cited-in-wall-street-journal-on-the-bipartisan-consensus-needed-to-rein-in-tariffs/)
+- **[Atlantic Council]** [Nikoladze cited by ACAMS on Hezbollah’s financial footprint in Venezuela](https://www.atlanticcouncil.org/insight-impact/in-the-news/nikoladze-cited-by-acams-on-hezbollahs-financial-footprint-in-venezuela/)
+
+---
+
 ## 2026-12-18
 
 ### Official & Regulatory
