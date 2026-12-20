@@ -1,52 +1,57 @@
 # Senate Passes S. 6088, the Export Controls Modernization Act: What It Would Mean for Compliance Programmes (20 Dec 2026)
 
-**Summary.** On 20 December 2026 the Senate reportedly passed S. 6088, the Export Controls Modernization Act, by unanimous consent. Reports say it carries versions of three chip-export measures: the AI OVERWATCH Act, the Chip Security Act and the MATCH Act. The House has yet to act and the text was not yet posted when the sources used here were written, so what follows is a watch-list, not an analysis of enacted law.
+**Summary.** On 20 December 2026 the Senate passed S. 6088, the Export Controls Modernization Act, by unanimous consent. Reports say it carries versions of the AI OVERWATCH Act, the Chip Security Act and the MATCH Act. The bill text was not public in the sources used, so the detailed provisions below come from the identical export-control provisions of the House and Senate FY2027 NDAA texts (8 Dec 2026), as analysed by a law firm, and are not verified against S. 6088. The House has five related chip bills on its floor list for the week of 21 December.
 
-> **Source and verification status.** The user supplied a "preliminary analysis report" of 20 December 2026 that reads as AI-generated and cites no sources. I treated it as a lead and checked the central facts through web searches (press, a sponsor's press-release page and a trade site, read through search extracts only). Passage by unanimous consent is reported by several outlets; **I could not confirm that the package includes the BLADE Act**, and the report's detailed thresholds, penalty figures and timelines come from component bills and NDAA drafts, not from the S. 6088 text, which I did not read. Not legal advice.
+> **Source and verification status.** Updated after further public-source research. Verified from press and sponsor pages (read through search extracts): the Senate vote, the three-measure description and the stalled NDAA. Verified from a Squire Patton Boggs article (read through a summarising tool) and CBO estimates: the NDAA provisions. **Still unconfirmed:** whether S. 6088 includes the BLADE Act or the remote-access measure; the final text; the House result. A user-supplied unsourced report was the starting lead; its figures match the NDAA provisions. Not legal advice.
 
-## Verified status (as reported)
+## Verified status
 
-- S. 6088 passed the Senate by unanimous consent on 20 December 2026, the day it was introduced, with no committee referral or amendment.
-- The sponsor, Sen. Cotton, said the Chip Security Act passed as part of the Act. A Senate aide told Bloomberg it carries versions of the AI OVERWATCH, Chip Security and MATCH Acts.
-- The FY2027 NDAA, which had carried those measures, stalled (Senate cloture reportedly failed 56 to 42 on 19 December; the House had rejected it earlier).
-- The House has not yet voted; reports point to votes on 21 December. The Congress ends on 3 January 2027, so the bill needs House passage and a presidential signature to become law.
+- Passed the Senate by unanimous consent early on 20 December, the day it was introduced by Sen. Cotton, without amendment. Long title: licences for export, reexport or in-country transfer of certain integrated circuits. The text was not on congress.gov as of Sunday morning.
+- Cotton's office said the Chip Security Act passed as part of the Act; a Senate aide told Bloomberg it carries versions of the AI OVERWATCH, Chip Security and MATCH Acts.
+- The NDAA that carried the measures stalled (Senate cloture reportedly failed 56 to 42 on 19 December; House NDAA vote counts differ across reports).
+- The House Clerk's list for the week of 21 December includes five bills under suspension of the rules (two-thirds needed): AI OVERWATCH (H.R. 6875), Chip Security (H.R. 3447), MATCH (H.R. 8170), Deterring American AI Model Theft (H.R. 8283) and a civil-penalty increase (H.R. 5853). Votes were expected on Monday 21 December; I found no result. The Congress ends on 3 January 2027.
 
-## Components and what they would require (from component bills and earlier reporting; not verified against S. 6088)
+## What the measures would require (NDAA texts of 8 Dec 2026; not verified against S. 6088)
 
-| Measure | Key obligations reported | Compliance impact |
+| Measure | Key obligations | Compliance impact |
 |---|---|---|
-| AI OVERWATCH Act | Individual licences for covered AI chips to parties in or owned from countries of concern; advance notice to Congress of licences and a congressional ability to block; remote-access treatment; an 18-month freeze on lowering thresholds | Slower licensing, more documentation of end users, remote access and domestic-supply impact |
-| Chip Security Act | Chip security mechanisms (such as location verification) on controlled chips (3A090, 4A090 and similar), with a study of further mechanisms; no kill-switch reported | Design and contract changes for chip makers, integrators, distributors and data-centre operators; verification duties |
-| MATCH Act | Identification of chokepoint equipment and facilities of concern; a window for allies to adopt comparable controls, failing which the U.S. may extend jurisdiction over foreign-made equipment; licensing for servicing restricted tools | Allied-supplier and secondary-jurisdiction risk for tool buyers and service providers |
-| BLADE Act (unconfirmed) | Report says: a public list of model-extraction attackers and possible IEEPA sanctions on facilitators | If included, new screening list for AI model providers and counterparties |
-| Enforcement changes (unverified for S. 6088) | Report says: higher civil penalties, a 10-year limitations period, more export control officers abroad | Higher exposure; longer look-back for records |
+| AI OVERWATCH Act | Statutory licensing for covered chips (3A090, 4A090 and above-threshold chips); licences for "restricted" chips (TPP of at least 21,000 or DRAM bandwidth of at least 6,500 GB/s) must be denied to countries of concern or parties with parents there; Congress gets licences 15 days before approval; certifications on domestic supply, KYC and remote access; aggregate shipments to China and Macau capped at 50% of U.S. end-use shipments; thresholds frozen 18 months; no general licences | Slower licensing; end-user, parent-company and remote-access documentation |
+| Remote-access provision (narrower Remote Access Security Act, within the AI OVERWATCH section) | BIS rules within 60 days requiring licences for remote access to covered chips by persons in or owned from countries of concern, on a knowing, reckless or negligent basis | Cloud and data-centre access controls, possibly building on the November 2026 interim rule; whether S. 6088 includes it is unconfirmed |
+| Chip Security Act | Verification that covered chips (3A090, 4A090, 5A002.z) have not been diverted; proposed rules within 270 days and an interim final rule within a year; methods include inventories, audits, attestations and software or firmware verification; no kill switch; failure reporting | Product design, contract and audit duties for makers, integrators, distributors and data-centre operators |
+| MATCH Act | Identify chokepoint equipment within 90 days; implement controls in 150 days (extendable); extend U.S. jurisdiction over foreign-made equipment if allies do not align; servicing licences; dry DUV excluded; five-year sunset | Allied-supplier and secondary-jurisdiction risk for tool buyers and service providers |
+| BLADE Act (in the NDAA texts; **unconfirmed for S. 6088**) | Identify model-extraction actors and fraudulent account networks; public AI Model Extraction Attackers List; Entity List referral; optional IEEPA blocking sanctions; carve-outs for terms-of-service-compliant research | New screening list for AI providers and counterparties |
+| ECRA enforcement (NDAA Sec. 10322; House H.R. 5853 and H.R. 8202 cover parts) | Base civil penalty from USD 300,000 to USD 1.2 million and transaction alternative from twice to four times the value; 10-year limitations period; five-year Export Control Officer programme (at least 30 officers); licensing decision goal of 90 days | Higher exposure; longer look-back, though the five-year EAR record retention period is not extended |
 
-See the [remote access rule note](2026-11-bis-remote-access-ifr-744-24.md) and the [Entity List additions note](2026-12-bis-entity-list-47-additions-ai-diversion-uae.md) for the administrative rules already in force.
+CBO describes current law as the greater of about USD 374,000 (inflation-adjusted) or twice the transaction value, and the 10-year period as doubling the current five years. See the [remote access rule note](2026-11-bis-remote-access-ifr-744-24.md) and the [Entity List additions note](2026-12-bis-entity-list-47-additions-ai-diversion-uae.md) for rules already in force.
 
 ## Why it matters
 
-1. If enacted, Congress would write chip licensing standards into statute and gain visibility into licences, which narrows executive flexibility on chip sales.
+1. If enacted, Congress would write chip licensing standards into statute and gain visibility into licences, narrowing executive flexibility on chip sales.
 2. Chip-security and verification duties reach the full chain, from design to data-centre operators.
 3. Allied controls become time-bound, with a fallback to extraterritorial U.S. controls.
+4. Penalty and limitations changes would affect any export-control programme, including programmes outside AI.
 
 ## Relevance to UAE and Gulf compliance functions
 
-- UAE data-centre operators, sovereign-AI projects and joint ventures with Chinese counterparties should expect tighter diligence on parent-company tests, remote-access arrangements and compute transfers.
-- Contracts with chip suppliers should anticipate location-verification, audit and notice clauses, and change-in-law provisions.
-- Equipment buyers relying on Dutch or Japanese tools should watch for allied alignment and servicing licence requirements.
-- Treat the report's penalty and limitations figures as unverified until the text is published; do not rely on them for programme design yet.
+- UAE data-centre operators, sovereign-AI projects and joint ventures with Chinese counterparties should expect tighter diligence on parent-company tests (the AI OVERWATCH text uses ultimate-parent and parent tests), remote access and compute transfers.
+- Contracts with chip suppliers should anticipate location-verification, audit and notice clauses and change-in-law provisions.
+- Equipment buyers relying on Dutch or Japanese tools should watch for allied alignment and servicing licences.
+- Retain records for the longer limitations period as a prudent step even though the EAR retention period is unchanged.
 
 ## Contested and unverified items
 
-- BLADE Act inclusion.
-- Thresholds, penalties, officer numbers, timelines and sunset provisions, which come from component bills or drafts.
-- Whether the remote-access measure from the NDAA drafts is in S. 6088.
-- Differences between reports on the number of bills the House will take up on 21 December.
-- House passage, signature and any effective dates.
+- Whether S. 6088 includes BLADE or the remote-access provision; no source confirms either. The user's report said a senator confirmed BLADE's inclusion; I found no such statement.
+- The S. 6088 text: all provision details are from the NDAA texts and may differ.
+- The covered-chip TPP threshold (around 4,800 per a press analyst) and chip-model coverage.
+- House vote results and any Senate re-passage; reports of the House NDAA vote counts conflict.
+- Preview items dated for 22 December that describe the House votes as having occurred were treated as schedule previews, not results.
 
 ## Sources
 
-- User-supplied preliminary analysis report on S. 6088 (20 December 2026; unsourced; used as a lead).
-- Press and trade reports of 19 to 20 December 2026 on the Senate vote and the NDAA stall (The Hill, FourWeekMBA, Chip Dispatch, MLQ, Unusual Whales, N Globe, GazeWire) and a sponsor press-release page, read through search extracts.
+- Press and trade reports of 18 to 20 December 2026 on the Senate vote, the NDAA stall and the House floor list (The Hill, FourWeekMBA, JBizNews, Chip Dispatch, MLQ, N Globe, Data Phoenix, newsroomamerica, stockanalysis), and a sponsor press-release page, read through search extracts.
+- House Clerk, "Bills This Week", week of 21 December 2026 (via search extract).
+- Squire Patton Boggs, "Congress moves to tighten technology export controls" (December 2026), on the FY2027 NDAA texts.
+- Sponsor releases and bill PDF for the BLADE Act (S. 5252); Congressional Record and govinfo text of the Remote Access Security Act (H.R. 2683); CBO cost estimates for H.R. 5853 and H.R. 8202.
+- User-supplied preliminary analysis report on S. 6088 (unsourced; used as a lead).
 
 *Informational only; not legal advice.*
