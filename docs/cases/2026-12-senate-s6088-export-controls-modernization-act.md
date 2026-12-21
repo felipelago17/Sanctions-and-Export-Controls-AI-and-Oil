@@ -38,6 +38,20 @@ CBO describes current law as the greater of about USD 374,000 (inflation-adjuste
 - Equipment buyers relying on Dutch or Japanese tools should watch for allied alignment and servicing licences.
 - Retain records for the longer limitations period as a prudent step even though the EAR retention period is unchanged.
 
+## Update, 21 Dec 2026: weekend brief
+
+A user-supplied weekend brief (prepared 21 Dec, unsourced beyond an outlet list; I could not retrieve the cited articles, so its outlet attributions are secondhand) adds the following.
+
+- **Sponsors and components (reported):** Cotton is sponsor, with bipartisan cosponsors reported including Schumer, Banks, Ricketts, McCormick and Kennedy. Component leads reported: AI OVERWATCH (Banks, Warren), Chip Security (Cotton), MATCH (Ricketts, Kim).
+- **BLADE and penalties:** the brief says POLITICO described the package as combining OVERWATCH, MATCH, Chip Security, BLADE and higher penalties, while Bloomberg named only the three chip bills and others mention BLADE and remote access only "in some accounts". **BLADE and remote access therefore remain unconfirmed**; the conflict is between outlets, not resolved by the text.
+- **Reported lobbying and changes:** European lobbying against MATCH (ASML, Nikon, Canon) and one OVERWATCH tweak reportedly requested by Lenovo (Bloomberg, per the brief). Not verified.
+- **House:** Chair Mast expects swift passage on Monday 21 Dec under suspension; Bloomberg reportedly says the language is nearly identical to the scheduled House bills. No result known at time of writing.
+- **Commerce rule:** the brief says Secretary Lutnick previewed at the 17 Dec hearing a forthcoming rule requiring location-verification software on certain chips (relates to the Chip Security Act; not verified; no text seen).
+- **Hearing context:** the brief repeats that senators rejected equating Nvidia's private no-sale list with the Entity List (see the [fact-check note](2026-12-politifact-lutnick-no-sell-list-vs-entity-list.md)) and that Megaspeed was listed in late November.
+- **Political visibility:** a 19 Dec satirical television sketch of the hearing is reported; it adds no facts and is not relied on.
+
+Watch list: House vote; text on Congress.gov; any House variation; signature timing; the location-verification rule; allied reactions (Netherlands, Japan, South Korea, EU) to MATCH.
+
 ## Contested and unverified items
 
 - Whether S. 6088 includes BLADE or the remote-access provision; no source confirms either. The user's report said a senator confirmed BLADE's inclusion; I found no such statement.
