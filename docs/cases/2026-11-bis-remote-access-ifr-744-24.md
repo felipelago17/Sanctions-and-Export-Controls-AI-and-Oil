@@ -202,6 +202,27 @@ Gibson Dunn (Timura, Bhavsar, Chae, Holmberg, Axelrod), "BIS Expands Advanced Co
 - **Practical points:** incumbents must choose between licensing, with extensive disclosure and risk of conditions curtailing customers, or not licensing and accepting enforcement, denial and possible Entity List risk. Expect negotiation over who files and who bears denial risk; revisit conditions precedent, covenants and termination rights in financing, supply and offtake documents. KYC should cover ultimate-parent headquarters, aggregate compute across linked facilities and end-use certifications. The briefing also flags possible effects on Chinese tech valuations and Hong Kong IPOs, and policy volatility tied to a pending trilateral summit.
 - **Recommended steps (five):** map shipments to the five countries and test the US-HQ exception; identify D:5-headquartered customers and measure aggregate access against the TPP threshold; decide quickly on the 90-day licence window; review project documents; strengthen KYC and end-use certification.
 
+## Practitioner commentary — Gibson Dunn, Bloomberg Law Insight (18 December 2026)
+
+Christopher Timura and Dharak Bhavsar (Gibson Dunn), "Chip Rule Leaves Data Center Ecosystem With Diligence Problem", Bloomberg Law, 18 Dec 2026, read from the full text supplied by the user. **Secondary commentary** published after the rule; it describes the rule as published on 19 November and is the first source in this note to state dates for licence and comment deadlines. Not checked against the Federal Register text.
+
+| Topic | Firm's reading |
+|---|---|
+| Core requirement | Licence to supply advanced AI chips and servers to any data centre that provides more than a set amount of compute to companies headquartered in China or another arms-embargoed country, or whose parent is headquartered there |
+| Deadline | Data centres serving such customers must obtain the licence by **15 February** (2027, by context) |
+| Comments | BIS is accepting comments through **19 January** and has invited advisory opinion requests |
+| Diligence expectation | BIS expects data centres to establish each customer's headquarters and ultimate ownership, and suppliers to obtain that information before shipping |
+| Separate pre-existing rule | A licence has long been required to supply advanced chips "for" a company headquartered in an arms-embargoed country. BIS now says it reads "for" broadly: the requirement applies when such a company pays for the chips or uses more than half of a data centre's compute, regardless of capacity |
+| Definition gap | The rule does not define "data center"; operator appears to be the main target |
+
+**Ecosystem exposure (firm's view).** Developers, landlords, lenders, server makers and offtake counterparties are not directly licensed but face exposure under the EAR's prohibition on financing, storing or servicing items with knowledge of a violation, where knowledge includes awareness of a high probability and can be inferred from disregarded warning signs. Beyond penalties, the article lists the cost of BIS investigations (subpoenas, records), lost revenue, impaired collateral and defaults where offtake-backed financing serves prohibited customers, and reputational scrutiny including from congressional staff.
+
+**Diligence obstacles.** Capacity may be contracted under offtake agreements, resold by neoclouds, bundled in managed services or spread across affiliates; operators may not know end users and a powered-shell landlord has no right to examine a tenant's customers. The article notes a 30 November warning from the State Department, DHS and USTR on six State Council decrees, one restricting collection of supply-chain information in China and one authorising penalties on companies that comply with foreign measures Beijing deems improper; a diligence questionnaire or refusal of service could carry legal risk in China and customers may decline to answer. See the [advisory note](2026-12-us-china-business-advisory-state-council-decrees.md). The firm suggests BIS may authorise some Chinese customers (for example civilian use on less advanced chips) only with enough usage information.
+
+**Practical steps suggested.** Map your role and counterparties; have operators focus diligence on customers whose headquarters or ownership may trace to China or another arms-embargoed country and whose usage nears the threshold; add contract terms for accurate ownership representations, prompt notice of change, and a right to suspend access if a change triggers a licence requirement; allocate risk in contracts and shipping documents; consider engaging BIS through comments and advisory opinions. The firm expects hundreds of licence applications and says uncertainty about sufficient diligence may halt projects.
+
+**Reconciliation.** The 19 January comment date and 15 February licence date are the firm's statements and are consistent with a 60-day comment period from a 19 November publication; the earlier alerts in this note gave no fixed dates. The "more than half" reading of "for" matches the CFR author's statement (see the [CFR note](2026-12-cfr-mcguire-how-china-obtained-export-controlled-ai-chips.md)). Verify both dates against the Federal Register.
+
 ## Contested and Unverified Items
 
 - **Draft status:** The display copy is a pre-publication draft; final text, section numbers and dates may differ.
@@ -225,6 +246,7 @@ Gibson Dunn (Timura, Bhavsar, Chae, Holmberg, Axelrod), "BIS Expands Advanced Co
 - **Foundry/OSAT dates, corroborated:** Gibson Dunn also gives 31 Dec 2026 and the 180-day lapse, attributing them to a separate April 2026 rule; the underlying rule has not been read here.
 - **Federal Register publication:** scheduled for 19 Nov 2026 per Gibson Dunn (as of 17 Nov) and others; a search on 19–20 Nov found **no Federal Register confirmation**. Treat the date as unconfirmed.
 - **Wiley alert (19 Nov):** consistent with the other alerts on the 12,000,000 TPP test, the 90-day window, the five-country licence and the recommender reporting requirement. It speaks of reporting to BIS (like Ashurst). It adds a "red flag" presumption of knowledge on a data centre's refusal to give KYC information and a US-headquartered exemption conditioned on reporting; neither is checked against rule text. Its "60 days" comment period is also unverified. It still treats the rule as effective "upon publication" and gives no Federal Register citation, so **publication remains unconfirmed from the alert itself**.
+- **Gibson Dunn Bloomberg Law article (18 Dec):** the 15 February licence deadline, 19 January comment date and 'more than half' reading of 'for' are the firm's statements, not verified against the rule text; no Federal Register citation was given.
 - **Secondary commentary:** Press characterisations (e.g. of motivations or political context) are not relied on here.
 
 ---
@@ -249,6 +271,7 @@ Gibson Dunn (Timura, Bhavsar, Chae, Holmberg, Axelrod), "BIS Expands Advanced Co
 - [AI Diffusion Rule / ECCN 4E091 Status](2026-11-ai-diffusion-rule-4e091-status.md)
 - [Commerce H200 Licensing to China — Empty-Office Licensees](2026-11-nyt-h200-china-licensees-vetting.md)
 - [BIS Affiliates Rule](../regulations/uae/bis-affiliates-rule.md)
+- Timura and Bhavsar (Gibson Dunn), "Chip Rule Leaves Data Center Ecosystem With Diligence Problem", Bloomberg Law Insight, 18 Dec 2026 (full text supplied by the user)
 
 ---
 
