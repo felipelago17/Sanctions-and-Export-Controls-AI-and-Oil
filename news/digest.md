@@ -9,6 +9,27 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-21
+
+### Official & Regulatory
+
+- **[Federal Register]** [Fisheries of the Northeastern United States; Framework Adjustments to Northeast Multispecies, Monkfish, Northeast Skate Complex, and Atlantic Herring Fisheries; 2025 Essential Fish Habitat Designations (2026-12-21)](https://www.federalregister.gov/documents/2026/12/21/2026-25965/fisheries-of-the-northeastern-united-states-framework-adjustments-to-northeast-multispecies-monkfish)
+- **[Federal Register]** [Atlantic Highly Migratory Species; Pelagic and Demersal Indicator Species Regulations (2026-12-21)](https://www.federalregister.gov/documents/2026/12/21/2026-25963/atlantic-highly-migratory-species-pelagic-and-demersal-indicator-species-regulations)
+- **[Federal Register]** [Reef Fish Fishery of the Gulf of America; Partial Holdback of Commercial Quota for the Deep-Water Grouper Complex (2026-12-21)](https://www.federalregister.gov/documents/2026/12/21/2026-25959/reef-fish-fishery-of-the-gulf-of-america-partial-holdback-of-commercial-quota-for-the-deep-water)
+- **[Federal Register]** [Duke Energy Progress, LLC.; Brunswick Steam Electric Plant, Units 1 and 2; Subsequent License Renewal Application (2026-12-21)](https://www.federalregister.gov/documents/2026/12/21/2026-25952/duke-energy-progress-llc-brunswick-steam-electric-plant-units-1-and-2-subsequent-license-renewal)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Think Tanks & Academic
+
+- **[Just Security]** [How Russia Is Recruiting Ukrainian Children to Conduct Attacks in Its War](https://www.justsecurity.org/179864/russia-recruiting-ukrainian-children-conduct-attacks-war/?utm_source=rss&utm_medium=rss&utm_campaign=russia-recruiting-ukrainian-children-conduct-attacks-war)
+- **[Just Security]** [Just Security’s Climate Archive](https://www.justsecurity.org/84303/just-securitys-climate-archive/?utm_source=rss&utm_medium=rss&utm_campaign=just-securitys-climate-archive)
+- **[Just Security]** [Just Security’s Russia–Ukraine War Archive](https://www.justsecurity.org/82513/just-securitys-russia-ukraine-war-archive/?utm_source=rss&utm_medium=rss&utm_campaign=just-securitys-russia-ukraine-war-archive)
+- **[Just Security]** [Just Security’s Artificial Intelligence Archive](https://www.justsecurity.org/99958/just-securitys-artificial-intelligence-archive/?utm_source=rss&utm_medium=rss&utm_campaign=just-securitys-artificial-intelligence-archive)
+- **[Just Security]** [Just Security’s Israel-Hamas War Archive](https://www.justsecurity.org/91970/just-securitys-israel-hamas-war-archive/?utm_source=rss&utm_medium=rss&utm_campaign=just-securitys-israel-hamas-war-archive)
+- **[Just Security]** [“In Focus” Syllabus Supplements: Russia’s War Against Ukraine (2022–2026)](https://www.justsecurity.org/153313/syllabus-supplements-russia-war-against-ukraine/?utm_source=rss&utm_medium=rss&utm_campaign=syllabus-supplements-russia-war-against-ukraine)
+
+---
+
 ## 2026-12-21 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
