@@ -433,5 +433,80 @@
       "EAR",
       "OFAC"
     ]
+  },
+  {
+    "event_id": "FR-2026-12-22-2126",
+    "date": "2026-12-22",
+    "event_name": "Notice of OFAC Sanctions Action",
+    "jurisdiction": "US",
+    "regulation": "Federal Register",
+    "status": "Final rule",
+    "enforcement_likelihood": "Medium",
+    "impact_assessment": "The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing updates to the identifying information of one person currently included on OFAC's Specially Designated Natio",
+    "tracking_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26077/notice-of-ofac-sanctions-action",
+    "topics": [
+      "EAR",
+      "OFAC"
+    ]
+  },
+  {
+    "event_id": "FR-2026-12-22-4705",
+    "date": "2026-12-22",
+    "event_name": "Revisions to the Safety and Environmental Management Systems Regulations",
+    "jurisdiction": "US",
+    "regulation": "Federal Register",
+    "status": "Final rule",
+    "enforcement_likelihood": "Medium",
+    "impact_assessment": "The Department of the Interior (DOI), through the Marine Minerals Administration (MMA), is proposing to update the Safety and Environmental Management Systems (SEMS) regulations. This includes updatin",
+    "tracking_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26076/revisions-to-the-safety-and-environmental-management-systems-regulations",
+    "topics": [
+      "EAR",
+      "OFAC"
+    ]
+  },
+  {
+    "event_id": "FR-2026-12-22-8764",
+    "date": "2026-12-22",
+    "event_name": "Notice of Department of State Sanctions Action",
+    "jurisdiction": "US",
+    "regulation": "Federal Register",
+    "status": "Final rule",
+    "enforcement_likelihood": "Medium",
+    "impact_assessment": "The U.S. Department of State is publishing the name of one entity that has been removed from the Department of the Treasury's List of Specially Designated Nationals and Blocked Persons (SDN List), adm",
+    "tracking_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26075/notice-of-department-of-state-sanctions-action",
+    "topics": [
+      "EAR",
+      "OFAC"
+    ]
+  },
+  {
+    "event_id": "FR-2026-12-22-4805",
+    "date": "2026-12-22",
+    "event_name": "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+    "jurisdiction": "US",
+    "regulation": "Federal Register",
+    "status": "Final rule",
+    "enforcement_likelihood": "Medium",
+    "impact_assessment": "The Bureau of Industry and Security (BIS) is publishing this correction to the temporary final rule \"DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and M",
+    "tracking_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
+    "topics": [
+      "EAR",
+      "OFAC"
+    ]
+  },
+  {
+    "event_id": "FR-2026-12-22-9991",
+    "date": "2026-12-22",
+    "event_name": "Reexport Retransfer Exemption and General Licenses",
+    "jurisdiction": "US",
+    "regulation": "Federal Register",
+    "status": "Final rule",
+    "enforcement_likelihood": "Medium",
+    "impact_assessment": "This rule implements changes to the International Traffic in Arms Regulations (ITAR) in support of the President's Executive Order 14268 of April 9, 2025, \"Reforming Foreign Defense Sales to Improve S",
+    "tracking_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26072/reexport-retransfer-exemption-and-general-licenses",
+    "topics": [
+      "EAR",
+      "OFAC"
+    ]
   }
 ]
