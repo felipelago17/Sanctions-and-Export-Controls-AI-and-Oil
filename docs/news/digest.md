@@ -9,6 +9,37 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-22
+
+### Official & Regulatory
+
+- **[Baker McKenzie Sanctions]** [BIS Imposes Worldwide Export Controls License Requirement on Certain Quantum and Semiconductor Technologies](https://sanctionsnews.bakermckenzie.com/bis-imposes-worldwide-export-controls-license-requirement-on-certain-quantum-and-semiconductor-technologies/)
+- **[Baker McKenzie Sanctions]** [UK: ECJU updates 43 OGELs and SIEL public performance targets](https://sanctionsnews.bakermckenzie.com/uk-ecju-updates-43-ogels-and-siel-public-performance-targets/)
+- **[Federal Register]** [Safety Management Safety Data, Designating Certain Safety Management System (SMS) Related Reports, Data, and Information Protected From Public Disclosure When Voluntarily Submitted to FAA (2026-12-22)](https://www.federalregister.gov/documents/2026/12/22/2026-26084/safety-management-safety-data-designating-certain-safety-management-system-sms-related-reports-data)
+- **[Federal Register]** [Notice of Proposed CERCLA Section 122(h)(1) Settlement Agreement for Recovery of Response Costs; Great Kills Park, Gateway National Recreation Area, New York (2026-12-22)](https://www.federalregister.gov/documents/2026/12/22/2026-26083/notice-of-proposed-cercla-section-122h1-settlement-agreement-for-recovery-of-response-costs-great)
+- **[Federal Register]** [Notice of Proposed CERCLA Section 122(h)(1) Settlement Agreement for Recovery of Response Costs; Dead Horse Bay Site and Spring Creek Park Site, Gateway National Recreation Area, New York (2026-12-22)](https://www.federalregister.gov/documents/2026/12/22/2026-26082/notice-of-proposed-cercla-section-122h1-settlement-agreement-for-recovery-of-response-costs-dead)
+- **[Federal Register]** [Notice of OFAC Sanctions Action (2026-12-22)](https://www.federalregister.gov/documents/2026/12/22/2026-26077/notice-of-ofac-sanctions-action)
+- **[Federal Register]** [Revisions to the Safety and Environmental Management Systems Regulations (2026-12-22)](https://www.federalregister.gov/documents/2026/12/22/2026-26076/revisions-to-the-safety-and-environmental-management-systems-regulations)
+- **[Federal Register]** [Notice of Department of State Sanctions Action (2026-12-22)](https://www.federalregister.gov/documents/2026/12/22/2026-26075/notice-of-department-of-state-sanctions-action)
+- **[Federal Register]** [DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction (2026-12-22)](https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and)
+- **[Federal Register]** [Reexport Retransfer Exemption and General Licenses (2026-12-22)](https://www.federalregister.gov/documents/2026/12/22/2026-26072/reexport-retransfer-exemption-and-general-licenses)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Law Firm Analysis
+
+- **[Gibson Dunn]** [Hillary Holmes Discusses Successful Year With Law360 After Being Named Capital Markets MVP](https://www.gibsondunn.com/hillary-holmes-discusses-successful-year-with-law360-after-being-named-capital-markets-mvp/)
+- **[Gibson Dunn]** [Gibson Dunn Wins Two Infra Global Investor Americas Awards](https://www.gibsondunn.com/gibson-dunn-wins-two-infra-global-investor-americas-awards/)
+
+### Think Tanks & Academic
+
+- **[Just Security]** [Stop Calling Russian Sabotage “Hybrid Warfare”](https://www.justsecurity.org/180349/russian-sabotage-hybrid-warfare-force/?utm_source=rss&utm_medium=rss&utm_campaign=russian-sabotage-hybrid-warfare-force)
+- **[Just Security]** [Reinvention Blueprint No. 8: A Sanctions Authority That Is Accountable, Limited, and Humane](https://www.justsecurity.org/166983/reinvention-blueprint-no-8-sanctions-authority/?utm_source=rss&utm_medium=rss&utm_campaign=reinvention-blueprint-no-8-sanctions-authority)
+- **[Atlantic Council]** [The dangerous distance between Anchorage and Miami for Trump’s Ukraine policy](https://www.atlanticcouncil.org/content-series/inflection-points/the-dangerous-distance-between-anchorage-and-miami-for-trumps-ukraine-policy/)
+- **[Atlantic Council]** [Europe’s phase-out of Russian gas enters its final and toughest phase](https://www.atlanticcouncil.org/dispatches/europes-phase-out-of-russian-gas-enters-its-final-and-toughest-phase/)
+- **[Atlantic Council]** [The road back to democracy in Hungary](https://www.atlanticcouncil.org/in-depth-research-reports/report/the-road-back-to-democracy-in-hungary/)
+
+---
+
 ## 2026-12-22 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
