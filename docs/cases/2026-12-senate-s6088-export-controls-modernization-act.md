@@ -52,6 +52,12 @@ A user-supplied weekend brief (prepared 21 Dec, unsourced beyond an outlet list;
 
 Watch list: House vote; text on Congress.gov; any House variation; signature timing; the location-verification rule; allied reactions (Netherlands, Japan, South Korea, EU) to MATCH.
 
+## Update, 22 Dec 2026: House passage reported; BLADE and remote access now reported as included
+
+- **House:** Borderlex reports the House passed the package 331 to 0 on Monday 21 Dec under a fast-track procedure, sending it to the President (single source; roll call not seen). See the [EU reaction note](2026-12-eu-reaction-match-act-passage.md).
+- **Components:** Newsweek reports that S. 6088 includes the AI Overwatch, Chip Security, MATCH, **BLADE** and ECRA Penalty Increase Acts, citing congressional records; The Next Web reports Senator McCormick said it includes his **Remote Access Security Act**, while Senator Warren's office told CNBC it combines language from the three chip bills. This **supersedes the earlier "unconfirmed" status** for BLADE, penalties and remote access at press-report level; the bill text itself is still not seen, so exact provisions (thresholds, dates, penalties) remain taken from the NDAA texts.
+- **Still open:** presidential signature or veto; the enrolled text; whether the House passed S. 6088 itself or House bills (the 21 Dec House list had five separate H.R. bills); the 150-day allied-assessment period reported for MATCH.
+
 ## Contested and unverified items
 
 - Whether S. 6088 includes BLADE or the remote-access provision; no source confirms either. The user's report said a senator confirmed BLADE's inclusion; I found no such statement.
