@@ -9,6 +9,32 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-23
+
+### Official & Regulatory
+
+- **[Federal Register]** [Safety Management Safety Data, Designating Certain Safety Management System (SMS) Related Reports, Data, and Information Protected From Public Disclosure When Voluntarily Submitted to FAA (2026-12-22)](https://www.federalregister.gov/documents/2026/12/22/2026-26084/safety-management-safety-data-designating-certain-safety-management-system-sms-related-reports-data)
+- **[Federal Register]** [Notice of Proposed CERCLA Section 122(h)(1) Settlement Agreement for Recovery of Response Costs; Great Kills Park, Gateway National Recreation Area, New York (2026-12-22)](https://www.federalregister.gov/documents/2026/12/22/2026-26083/notice-of-proposed-cercla-section-122h1-settlement-agreement-for-recovery-of-response-costs-great)
+- **[Federal Register]** [Notice of Proposed CERCLA Section 122(h)(1) Settlement Agreement for Recovery of Response Costs; Dead Horse Bay Site and Spring Creek Park Site, Gateway National Recreation Area, New York (2026-12-22)](https://www.federalregister.gov/documents/2026/12/22/2026-26082/notice-of-proposed-cercla-section-122h1-settlement-agreement-for-recovery-of-response-costs-dead)
+- **[Federal Register]** [Notice of OFAC Sanctions Action (2026-12-22)](https://www.federalregister.gov/documents/2026/12/22/2026-26077/notice-of-ofac-sanctions-action)
+- **[Federal Register]** [Revisions to the Safety and Environmental Management Systems Regulations (2026-12-22)](https://www.federalregister.gov/documents/2026/12/22/2026-26076/revisions-to-the-safety-and-environmental-management-systems-regulations)
+- **[Federal Register]** [Notice of Department of State Sanctions Action (2026-12-22)](https://www.federalregister.gov/documents/2026/12/22/2026-26075/notice-of-department-of-state-sanctions-action)
+- **[Federal Register]** [DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction (2026-12-22)](https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and)
+- **[Federal Register]** [Reexport Retransfer Exemption and General Licenses (2026-12-22)](https://www.federalregister.gov/documents/2026/12/22/2026-26072/reexport-retransfer-exemption-and-general-licenses)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Think Tanks & Academic
+
+- **[Just Security]** [Catch Up on 2026 and Look Ahead to 2027 with Just Security Resources](https://www.justsecurity.org/180441/2026-2027-just-security-resources/?utm_source=rss&utm_medium=rss&utm_campaign=2026-2027-just-security-resources)
+- **[Just Security]** [Stop Calling Russian Sabotage “Hybrid Warfare”](https://www.justsecurity.org/180349/russian-sabotage-hybrid-warfare-force/?utm_source=rss&utm_medium=rss&utm_campaign=russian-sabotage-hybrid-warfare-force)
+- **[Just Security]** [Reinvention Blueprint No. 8: A Sanctions Authority That Is Accountable, Limited, and Humane](https://www.justsecurity.org/166983/reinvention-blueprint-no-8-sanctions-authority/?utm_source=rss&utm_medium=rss&utm_campaign=reinvention-blueprint-no-8-sanctions-authority)
+- **[Atlantic Council]** [As Russia probes NATO airspace, Europe debates defending Ukraine’s skies](https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-probes-nato-airspace-europe-debates-defending-ukraines-skies/)
+- **[Atlantic Council]** [Braw in Foreign Policy on a near sabotage attempt by the Russian shadow fleet](https://www.atlanticcouncil.org/commentary/braw-in-foreign-policy-on-a-near-sabotage-attempt-by-the-russian-shadow-fleet/)
+- **[Atlantic Council]** [Anatomy of an asymmetric confrontation: The Alliance of Sahel States versus extremist insurgents](https://www.atlanticcouncil.org/in-depth-research-reports/report/anatomy-of-an-asymmetric-confrontation-the-alliance-of-sahel-states-versus-extremist-insurgents/)
+- **[Atlantic Council]** [The dangerous distance between Anchorage and Miami for Trump’s Ukraine policy](https://www.atlanticcouncil.org/content-series/inflection-points/the-dangerous-distance-between-anchorage-and-miami-for-trumps-ukraine-policy/)
+
+---
+
 ## 2026-12-23 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
