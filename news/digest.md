@@ -9,6 +9,32 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-24
+
+### Official & Regulatory
+
+- **[Baker McKenzie Sanctions]** [The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More](https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/)
+- **[Federal Register]** [Airworthiness Directives; ATR-GIE Avions de Transport Régional Airplanes (2026-12-23)](https://www.federalregister.gov/documents/2026/12/23/2026-26231/airworthiness-directives-atr-gie-avions-de-transport-rgional-airplanes)
+- **[Federal Register]** [Airworthiness Directives; Bombardier, Inc. Airplanes (2026-12-23)](https://www.federalregister.gov/documents/2026/12/23/2026-26230/airworthiness-directives-bombardier-inc-airplanes)
+- **[Federal Register]** [Submission for Office of Management and Budget Review; Annual Model Plan by the Low Income Home Energy Assistance Program (2026-12-23)](https://www.federalregister.gov/documents/2026/12/23/2026-26224/submission-for-office-of-management-and-budget-review-annual-model-plan-by-the-low-income-home)
+- **[Federal Register]** [Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Venture Global CP2 LNG Expansion Project on Monkey Island in Cameron Parish, Louisiana (2026-12-23)](https://www.federalregister.gov/documents/2026/12/23/2026-26222/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the)
+- **[Federal Register]** [Designation of Areas for Air Quality Planning Purposes; California; Sacramento Metro Ozone Nonattainment Area; Reclassification to Severe (2026-12-23)](https://www.federalregister.gov/documents/2026/12/23/2026-26218/designation-of-areas-for-air-quality-planning-purposes-california-sacramento-metro-ozone)
+- **[Federal Register]** [Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; Albuquerque-Bernalillo County, New Mexico; Control of Emissions From Existing Other Solid Waste Incineration Units (2026-12-23)](https://www.federalregister.gov/documents/2026/12/23/2026-26215/approval-and-promulgation-of-state-air-quality-plans-for-designated-facilities-and-pollutants)
+- **[Federal Register]** [Freeport LNG Development, L.P.; FLNG Liquefaction, LLC; FLNG Liquefaction 2, LLC; FLNG Liquefaction 3, LLC; FLNG Liquefaction 4, LLC; Notice of Scoping Period Requesting Comments on Environmental Issues for the Proposed PTF Flaring Reduction Project (2026-12-23)](https://www.federalregister.gov/documents/2026/12/23/2026-26212/freeport-lng-development-lp-flng-liquefaction-llc-flng-liquefaction-2-llc-flng-liquefaction-3-llc)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Think Tanks & Academic
+
+- **[Atlantic Council]** [Why Trump can’t count on a Venezuela model for Cuba](https://www.atlanticcouncil.org/dispatches/why-trump-cant-count-on-a-venezuela-model-for-cuba/)
+- **[Atlantic Council]** [Venezuela Reform Tracker](https://www.atlanticcouncil.org/commentary/trackers-and-data-visualizations/venezuela-reform-tracker/)
+- **[Atlantic Council]** [Russia, China, and the Iran War](https://www.atlanticcouncil.org/in-depth-research-reports/report/russia-china-and-the-iran-war/)
+- **[Atlantic Council]** [The Iran War and an emerging regional order](https://www.atlanticcouncil.org/in-depth-research-reports/report/the-iran-war-and-an-emerging-regional-order/)
+- **[Atlantic Council]** [Politics and geopolitics of the Iran War](https://www.atlanticcouncil.org/in-depth-research-reports/report/politics-and-geopolitics-of-the-iran-war/)
+- **[Atlantic Council]** [Iran war dilemmas confront key regional players](https://www.atlanticcouncil.org/in-depth-research-reports/report/iran-war-dilemmas-confront-key-regional-players/)
+- **[Atlantic Council]** [The defense-industrial reset of tomorrow’s battlefield: Lessons learned from the war with Iran](https://www.atlanticcouncil.org/in-depth-research-reports/report/the-defense-industrial-reset-of-tomorrows-battlefield-lessons-learned-from-the-war-with-iran/)
+
+---
+
 ## 2026-12-24 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
