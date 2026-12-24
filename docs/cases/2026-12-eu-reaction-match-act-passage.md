@@ -34,7 +34,7 @@
 
 ## Contested and unverified items
 
-- The 331 to 0 vote and presidential-action status (check Congress.gov and the House roll call).
+- The 331 to 0 vote is now corroborated by other outlets (24 Dec update); presidential-action status remains open (check Congress.gov).
 - Whether the enacted text includes the MATCH provisions as described (the 150-day period is the article's account; the NDAA-draft text had 90 days to identify and 150 days to implement).
 - The article's remark that Sen. Schumer will lead the Senate from January was not verified and is not relied on.
 - Quotes and positions are as reported by one outlet.

@@ -58,6 +58,12 @@ Watch list: House vote; text on Congress.gov; any House variation; signature tim
 - **Components:** Newsweek reports that S. 6088 includes the AI Overwatch, Chip Security, MATCH, **BLADE** and ECRA Penalty Increase Acts, citing congressional records; The Next Web reports Senator McCormick said it includes his **Remote Access Security Act**, while Senator Warren's office told CNBC it combines language from the three chip bills. This **supersedes the earlier "unconfirmed" status** for BLADE, penalties and remote access at press-report level; the bill text itself is still not seen, so exact provisions (thresholds, dates, penalties) remain taken from the NDAA texts.
 - **Still open:** presidential signature or veto; the enrolled text; whether the House passed S. 6088 itself or House bills (the 21 Dec House list had five separate H.R. bills); the 150-day allied-assessment period reported for MATCH.
 
+## Update, 24 Dec 2026: passage corroborated; presidential action pending
+
+- **House 331 to 0 on 21 Dec is now corroborated** by several outlets (ABC News, Manufacturing Dive, AP via NeoTeo, SCMP); the House acted on the Senate-passed bill, which goes to the President.
+- **Components:** Manufacturing Dive reports the bill combines the Overwatch, Remote Access Security, Chip Security, MATCH and BLADE Acts, consistent with the 22 Dec press reports; ABC News describes two chip tiers ("restricted" such as Blackwell, "covered" such as H200), a ban on licences for restricted chips to companies inside China, 15 days' notice to Congress for covered-chip licences, and a difference from the NDAA text that would let Commerce theoretically approve some sales to Chinese companies outside China. WIRED, via NeoTeo, reports the USD 1.2 million penalty, 10-year limitations period and at least 30 export-control officers. Press-level; the enrolled text was still not read.
+- **President:** no signature or veto found. Trump said "we'll see"; the constitutional 10-day clock (Sundays excepted) is described in the [China response note](2026-12-china-response-s6088-mofcom-countermeasures.md).
+
 ## Contested and unverified items
 
 - Whether S. 6088 includes BLADE or the remote-access provision; no source confirms either. The user's report said a senator confirmed BLADE's inclusion; I found no such statement.
