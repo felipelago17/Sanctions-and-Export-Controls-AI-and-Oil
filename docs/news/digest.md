@@ -9,6 +9,25 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-25
+
+### Official & Regulatory
+
+- **[Baker McKenzie Sanctions]** [The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More](https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/)
+- **[Federal Register]** [Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities (2026-12-28)](https://www.federalregister.gov/documents/2026/12/28/2026-26380/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional)
+- **[Federal Register]** [Standardizing Requesting and Scheduling Hearings Before an Administrative Law Judge (2026-12-28)](https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge)
+- **[Federal Register]** [Intent To Request Revision From OMB of One Current Public Collection of Information: REAL ID: Minimum Standards for Driver's Licenses and Identification Cards Acceptable by Federal Agencies for Official Purposes; Waiver for Mobile Driver's License (2026-12-28)](https://www.federalregister.gov/documents/2026/12/28/2026-26353/intent-to-request-revision-from-omb-of-one-current-public-collection-of-information-real-id-minimum)
+- **[Federal Register]** [Certain Aluminum Foil From the Republic of Türkiye: Preliminary Results of Countervailing Duty Administrative Review; 2024 (2026-12-28)](https://www.federalregister.gov/documents/2026/12/28/2026-26351/certain-aluminum-foil-from-the-republic-of-trkiye-preliminary-results-of-countervailing-duty)
+- **[Federal Register]** [Northern States Power Company; Prairie Island Nuclear Generating Plant, Units 1 and 2; Subsequent License Renewal Application (2026-12-28)](https://www.federalregister.gov/documents/2026/12/28/2026-26350/northern-states-power-company-prairie-island-nuclear-generating-plant-units-1-and-2-subsequent)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Law Firm Analysis
+
+- **[ExportLawBlog (Clif Burns)]** [OFAC Threatens Santa Over Gifts For Cuban Children](https://www.exportlawblog.com/archives/9707)
+- **[Gibson Dunn]** [Hillary Holmes Discusses M&A Landscape in Oil and Gas Markets in 2027 on Bloomberg TV’s “Bloomberg Deals”](https://www.gibsondunn.com/hillary-holmes-discusses-ma-landscape-in-oil-and-gas-markets-in-2027-on-bloomberg-tvs-bloomberg-deals/)
+
+---
+
 ## 2026-12-25 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
