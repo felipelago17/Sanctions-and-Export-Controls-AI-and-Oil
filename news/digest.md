@@ -9,6 +9,27 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-30
+
+### Official & Regulatory
+
+- **[Federal Register]** [Agency Information Collection Activities; Submission for OMB Review; Comment Request; Multiple Internal Revenue Service Information Collection Requests (2026-12-30)](https://www.federalregister.gov/documents/2026/12/30/2026-26582/agency-information-collection-activities-submission-for-omb-review-comment-request-multiple-internal)
+- **[Federal Register]** [General Applicability Public Interest Waiver to Indian Tribes Final Determination Extension of Manufactured Products Waiver (2026-12-30)](https://www.federalregister.gov/documents/2026/12/30/2026-26581/general-applicability-public-interest-waiver-to-indian-tribes-final-determination-extension-of)
+- **[Federal Register]** [Pipeline Safety: Information Collection Activities (2026-12-30)](https://www.federalregister.gov/documents/2026/12/30/2026-26577/pipeline-safety-information-collection-activities)
+- **[Federal Register]** [Renewal of Advisory Committee for Nuclear Security (ACNS) (2026-12-30)](https://www.federalregister.gov/documents/2026/12/30/2026-26576/renewal-of-advisory-committee-for-nuclear-security-acns)
+- **[Federal Register]** [Agency Information Collection Activity Under OMB Review: Per Diem to States for Care of Eligible Veterans in State Homes (2026-12-30)](https://www.federalregister.gov/documents/2026/12/30/2026-26572/agency-information-collection-activity-under-omb-review-per-diem-to-states-for-care-of-eligible)
+- **[Federal Register]** [Agency Information Collection Activity Under OMB Review: VA Pilot Program on Graduate Medical Education and Residency (PPGMER) (2026-12-30)](https://www.federalregister.gov/documents/2026/12/30/2026-26570/agency-information-collection-activity-under-omb-review-va-pilot-program-on-graduate-medical)
+- **[Federal Register]** [Port Arthur LNG North, LLC; Notice of Scoping Period Requesting Comments on Environmental Issues for the Planned Port Arthur LNG North Project, and Notice of Public Scoping Session (2026-12-30)](https://www.federalregister.gov/documents/2026/12/30/2026-26567/port-arthur-lng-north-llc-notice-of-scoping-period-requesting-comments-on-environmental-issues-for)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Think Tanks & Academic
+
+- **[Just Security]** [Más de 100 Expertos en Derecho Internacional: El Ataque Contra Cuba es Manifiestamente Ilícito](https://www.justsecurity.org/180716/expertos-ataque-cuba-manifiestamente-ilicito/?utm_source=rss&utm_medium=rss&utm_campaign=expertos-ataque-cuba-manifiestamente-ilicito)
+- **[Atlantic Council]** [The long economic tail of precision military strikes against Cuba](https://www.atlanticcouncil.org/dispatches/the-long-economic-tail-of-precision-military-strikes-against-cuba/)
+- **[Atlantic Council]** [Europe must act to defend against Russia’s escalating information war](https://www.atlanticcouncil.org/blogs/ukrainealert/europe-must-act-to-defend-against-russias-escalating-information-war/)
+
+---
+
 ## 2026-12-30 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
