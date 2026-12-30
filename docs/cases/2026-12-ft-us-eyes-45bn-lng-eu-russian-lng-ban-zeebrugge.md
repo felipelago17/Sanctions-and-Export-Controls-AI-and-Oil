@@ -29,7 +29,7 @@ Short-term contracts concluded before 17 June 2025: LNG banned from 25 April 202
 
 - The ambassador expects bids from the Middle East; Gulf energy and shipping companies bidding for European terminal capacity or LNG supply should screen counterparties for Russian-origin cargo and Novatek or Yamal LNG links, and document EU, UK and US sanctions analysis before bidding.
 - Transshipment and re-export routes through Europe for cargoes of mixed origin are the main diversion risk; add origin and ownership warranties.
-- For shipping teams, see the repository home page for vessel and cargo screening resources](../index.md).
+- For shipping teams, see the [repository home page](../index.md) for vessel and cargo screening resources.
 
 ## Contested and unverified items
 
