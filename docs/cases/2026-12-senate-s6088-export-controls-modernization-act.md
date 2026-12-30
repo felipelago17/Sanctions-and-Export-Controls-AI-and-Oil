@@ -73,6 +73,10 @@ Watch list: House vote; text on Congress.gov; any House variation; signature tim
 - **Not covered by the blog:** self-disclosure, export control officers or chip provisions. Its product claims (visitor-log software) were not verified and are not relied on.
 - **Practical point (the blog's advice, reasonable for any holder of controlled technology):** pull a visit record from five years ago to test retrieval, pause deletion of visitor, escort and screening records kept five years or less, and set a new period (the blog suggests ten, with ID images on a shorter schedule) with counsel.
 
+## Update, 30 Dec 2026: President declines to sign
+
+The 24 Dec signing statement was reversed on 27 Dec: Trump said he will not sign but did not announce a veto, so the bill would become law without signature, with 1 January reported as the deadline. A White House message to Republican members, reported by Axios, warned of war risk. See the [dedicated note](2026-12-trump-declines-to-sign-export-controls-modernization-act.md). Not enacted as of 30 Dec in the sources read.
+
 ## Contested and unverified items
 
 - Whether S. 6088 includes BLADE or the remote-access provision; no source confirms either. The user's report said a senator confirmed BLADE's inclusion; I found no such statement.
