@@ -94,3 +94,7 @@ The 24 Dec signing statement was reversed on 27 Dec: Trump said he will not sign
 - User-supplied preliminary analysis report on S. 6088 (unsourced; used as a lead).
 
 *Informational only; not legal advice.*
+
+## Update, 31 Dec: practitioner section-by-section review
+
+A 30 Dec law-firm alert gives a detailed reading of the combined bill (thresholds, definitions, computed 2027 deadlines, ten-year limitations period, USD 1.2M or 4x penalty) and states that the Act takes effect on 2 January 2027. See [the practitioner review](2026-12-afs-ecma-practitioner-review-section-by-section.md). Enactment and the 1 versus 2 January date remain unconfirmed here.
