@@ -9,6 +9,28 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-31
+
+### Official & Regulatory
+
+- **[Federal Register]** [Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher/Processors Using Hook-and-Line Gear in the Western Regulatory Area of the Gulf of Alaska (2026-12-31)](https://www.federalregister.gov/documents/2026/12/31/2026-26659/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcherprocessors-using)
+- **[Federal Register]** [Notice of Intent To Prepare an Environmental Impact Statement for the Proposed Pink Mountain Limestone Quarry Project, Moapa Valley, Clark County, Nevada (2026-12-31)](https://www.federalregister.gov/documents/2026/12/31/2026-26652/notice-of-intent-to-prepare-an-environmental-impact-statement-for-the-proposed-pink-mountain)
+- **[Federal Register]** [Change in Control (2026-12-31)](https://www.federalregister.gov/documents/2026/12/31/2026-26649/change-in-control)
+- **[Federal Register]** [Rio Grande LNG, LLC; Application for Blanket Authorization To Export Previously Imported Liquefied Natural Gas (2026-12-31)](https://www.federalregister.gov/documents/2026/12/31/2026-26648/rio-grande-lng-llc-application-for-blanket-authorization-to-export-previously-imported-liquefied)
+- **[Federal Register]** [Safety Zone; Acushnet River, New Bedford, MA (2026-12-31)](https://www.federalregister.gov/documents/2026/12/31/2026-26640/safety-zone-acushnet-river-new-bedford-ma)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Law Firm Analysis
+
+- **[Gibson Dunn]** [Taxpayer Assistance and Service Act Expands Options for Resolving IRS Disputes](https://www.gibsondunn.com/taxpayer-assistance-and-service-act-expands-options-for-resolving-irs-disputes/)
+
+### Think Tanks & Academic
+
+- **[Atlantic Council]** [Kremlin-linked tech is Putin’s secret weapon in Russia’s shadow war](https://www.atlanticcouncil.org/blogs/ukrainealert/kremlin-linked-tech-is-putins-secret-weapon-in-russias-shadow-war/)
+- **[Atlantic Council]** [The Cuba strikes won’t change China’s approach to Taiwan. But Trump’s words might.](https://www.atlanticcouncil.org/dispatches/the-cuba-strikes-wont-change-chinas-approach-to-taiwan-but-trumps-words-might/)
+
+---
+
 ## 2026-12-31 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
