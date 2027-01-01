@@ -9,6 +9,33 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2027-01-01
+
+### Official & Regulatory
+
+- **[Federal Register]** [FY 2026 Annual Compliance Report (2027-01-04)](https://www.federalregister.gov/documents/2027/01/04/2026-26703/fy-2026-annual-compliance-report)
+- **[Federal Register]** [Certain Quick Disconnect Devices, Products Containing the Same, and Components Thereof; Notice of Institution of Investigation (2027-01-04)](https://www.federalregister.gov/documents/2027/01/04/2026-26702/certain-quick-disconnect-devices-products-containing-the-same-and-components-thereof-notice-of)
+- **[Federal Register]** [Safety Zone; Bodega Bay Bar Closure, Bodega Bay, CA (2027-01-04)](https://www.federalregister.gov/documents/2027/01/04/2026-26697/safety-zone-bodega-bay-bar-closure-bodega-bay-ca)
+- **[Federal Register]** [Carbon Steel Butt-Weld Pipe Fittings From Brazil, China, Japan, Taiwan, and Thailand; Institution of Five-Year Reviews (2027-01-04)](https://www.federalregister.gov/documents/2027/01/04/2026-26695/carbon-steel-butt-weld-pipe-fittings-from-brazil-china-japan-taiwan-and-thailand-institution-of)
+- **[Federal Register]** [Hydrofluorocarbon Blends From China; Institution of a Five-Year Review (2027-01-04)](https://www.federalregister.gov/documents/2027/01/04/2026-26694/hydrofluorocarbon-blends-from-china-institution-of-a-five-year-review)
+- **[Federal Register]** [Certain Uncoated Paper From Australia, Brazil, China, Indonesia, and Portugal; Institution of Five-Year Reviews (2027-01-04)](https://www.federalregister.gov/documents/2027/01/04/2026-26693/certain-uncoated-paper-from-australia-brazil-china-indonesia-and-portugal-institution-of-five-year)
+- **[Federal Register]** [Stainless Steel Wire Rod From Japan, South Korea, and Taiwan; Institution of Five-Year Reviews (2027-01-04)](https://www.federalregister.gov/documents/2027/01/04/2026-26692/stainless-steel-wire-rod-from-japan-south-korea-and-taiwan-institution-of-five-year-reviews)
+- **[Federal Register]** [Initiation of Five-Year (Sunset) Reviews (2027-01-04)](https://www.federalregister.gov/documents/2027/01/04/2026-26689/initiation-of-five-year-sunset-reviews)
+- **[Federal Register]** [Request for Medicaid and CHIP Payment and Access Commission (MACPAC) Nominations (2027-01-04)](https://www.federalregister.gov/documents/2027/01/04/2026-26687/request-for-medicaid-and-chip-payment-and-access-commission-macpac-nominations)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Law Firm Analysis
+
+- **[Gibson Dunn]** [IRS and Treasury Issue Proposed Regulations on Fiscal Sponsorship Arrangements](https://www.gibsondunn.com/irs-and-treasury-issue-proposed-regulations-on-fiscal-sponsorship-arrangements/)
+- **[Gibson Dunn]** [Texas Supreme Court Holds Import–Export Clause Bars Tax on Export-Bound Oil Held in Storage](https://www.gibsondunn.com/texas-supreme-court-holds-import-export-clause-bars-tax-on-export-bound-oil-held-in-storage/)
+- **[Gibson Dunn]** [Taxpayer Assistance and Service Act Expands Options for Resolving IRS Disputes](https://www.gibsondunn.com/taxpayer-assistance-and-service-act-expands-options-for-resolving-irs-disputes/)
+
+### Think Tanks & Academic
+
+- **[Atlantic Council]** [Kremlin-linked tech is Putin’s secret weapon in Russia’s shadow war](https://www.atlanticcouncil.org/blogs/ukrainealert/kremlin-linked-tech-is-putins-secret-weapon-in-russias-shadow-war/)
+
+---
+
 ## 2027-01-01 - BIS Affiliates Rule Monitor *(auto)*
 
 *Anthropic API error - raw Federal Register items logged below.*
