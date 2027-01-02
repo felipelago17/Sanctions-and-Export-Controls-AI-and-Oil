@@ -9,6 +9,27 @@ See [Additional Sources & Literature](../additional-sources.md) for the full sou
 ---
 
 <!-- DIGEST_START -->
+## 2027-01-02
+
+### Official & Regulatory
+
+- **[Federal Register]** [FY 2026 Annual Compliance Report (2027-01-04)](https://www.federalregister.gov/documents/2027/01/04/2026-26703/fy-2026-annual-compliance-report)
+- **[Federal Register]** [Certain Quick Disconnect Devices, Products Containing the Same, and Components Thereof; Notice of Institution of Investigation (2027-01-04)](https://www.federalregister.gov/documents/2027/01/04/2026-26702/certain-quick-disconnect-devices-products-containing-the-same-and-components-thereof-notice-of)
+- **[Federal Register]** [Safety Zone; Bodega Bay Bar Closure, Bodega Bay, CA (2027-01-04)](https://www.federalregister.gov/documents/2027/01/04/2026-26697/safety-zone-bodega-bay-bar-closure-bodega-bay-ca)
+- **[Federal Register]** [Carbon Steel Butt-Weld Pipe Fittings From Brazil, China, Japan, Taiwan, and Thailand; Institution of Five-Year Reviews (2027-01-04)](https://www.federalregister.gov/documents/2027/01/04/2026-26695/carbon-steel-butt-weld-pipe-fittings-from-brazil-china-japan-taiwan-and-thailand-institution-of)
+- **[Federal Register]** [Hydrofluorocarbon Blends From China; Institution of a Five-Year Review (2027-01-04)](https://www.federalregister.gov/documents/2027/01/04/2026-26694/hydrofluorocarbon-blends-from-china-institution-of-a-five-year-review)
+- **[Federal Register]** [Certain Uncoated Paper From Australia, Brazil, China, Indonesia, and Portugal; Institution of Five-Year Reviews (2027-01-04)](https://www.federalregister.gov/documents/2027/01/04/2026-26693/certain-uncoated-paper-from-australia-brazil-china-indonesia-and-portugal-institution-of-five-year)
+- **[Federal Register]** [Stainless Steel Wire Rod From Japan, South Korea, and Taiwan; Institution of Five-Year Reviews (2027-01-04)](https://www.federalregister.gov/documents/2027/01/04/2026-26692/stainless-steel-wire-rod-from-japan-south-korea-and-taiwan-institution-of-five-year-reviews)
+- **[Federal Register]** [Initiation of Five-Year (Sunset) Reviews (2027-01-04)](https://www.federalregister.gov/documents/2027/01/04/2026-26689/initiation-of-five-year-sunset-reviews)
+- **[Federal Register]** [Request for Medicaid and CHIP Payment and Access Commission (MACPAC) Nominations (2027-01-04)](https://www.federalregister.gov/documents/2027/01/04/2026-26687/request-for-medicaid-and-chip-payment-and-access-commission-macpac-nominations)
+- **[DOJ NSD]** [Press Releases](https://www.justice.gov/news/press-releases)
+
+### Think Tanks & Academic
+
+- **[Atlantic Council]** [Venezuela is freer a year after Maduro, but it isn’t free yet](https://www.atlanticcouncil.org/dispatches/venezuela-is-freer-a-year-after-maduro-but-it-isnt-free-yet/)
+
+---
+
 ## 2027-01-01
 
 ### Official & Regulatory
